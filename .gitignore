@@ -10,3 +10,25 @@ Submit_Manuscript/
 ExpEyeRes/
 *.gz
 *.tar
+
+# Sensitive credentials
+*.token
+*.jwt
+.Renviron
+.env
+config_secret.R
+
+# R session data
+.RData
+.Rhistory
+.Rproj.user/
+
+# Large data files
+*.vcf.gz
+CP2/data/GSE228370/
+CP2/data/GSE223681/
+
+# Temporary
+*.cache
+*.tmp
+~$*
