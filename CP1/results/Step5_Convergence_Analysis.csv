@@ -1,0 +1,5 @@
+Receptor_Class,Receptors_in_Network,Hippo_Nodes_in_Network,Paths_Found,Converges,Example_Path
+Muscarinic,5,8,40,True,CHRM1 → ACHE → EGFR → LATS1 (dist=3)
+Adrenergic,3,8,24,True,ADRA2A → CHRM3 → CHRM2 → DVL2 → LATS1 (dist=4)
+Nicotinic,4,8,32,True,CHRNA3 → ACHE → EGFR → LATS1 (dist=3)
+Dopamine,2,8,16,True,DRD1 → FOS → TP53 → LATS1 (dist=3)

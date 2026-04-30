@@ -1,0 +1,12 @@
+*.md
+*.docx
+*.pdf
+*.png
+*.svg
+*.tiff
+*.pptx
+*.html
+Submit_Manuscript/
+ExpEyeRes/
+*.gz
+*.tar
