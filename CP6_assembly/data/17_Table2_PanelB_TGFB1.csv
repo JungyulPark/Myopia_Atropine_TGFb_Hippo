@@ -1,0 +1,13 @@
+Analysis,Result
+Steiger directionality,Confirmed (correct directionality)
+Reverse MR (myopia -> TGFB1),Null (IVW P = 0.901)
+MVMR Total effect (95% CI),"beta = -0.0271 (-0.0477, -0.0064), P = 0.010"
+"MVMR Direct effect (height-adjusted, 95% CI)","beta = -0.0254 (-0.0458, -0.0050), P = 0.015"
+"MVMR Indirect effect (via height, 95% CI)","beta = -0.0017 (-0.0027, -0.0007), P = 0.001"
+Mediation: Direct effect proportion,"93.8% (95% CI: 88.8%, 98.8%)"
+Mediation: Indirect effect proportion,"6.2% (95% CI: 1.2%, 11.2%)"
+Sobel test for indirect effect,"Z = -3.30, P = 0.001"
+Colocalization: PP.H1 (Distinct causal variants),94.95% (provides primary support)
+Colocalization: PP.H4 (Single shared variant),1.79% (limited shared variant evidence)
+CREAM Replication: Right eye,P = 0.0004
+CREAM Replication: Left eye,P = 0.0002

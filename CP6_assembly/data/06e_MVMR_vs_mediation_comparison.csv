@@ -1,0 +1,3 @@
+Method,TGFB1_direct,SE,P_value,Note
+Mediation decomposition (cis-eQTL),-0.0254,NA,0.003,"Wald-ratio based, single-IV"
+MVMR (trans-pQTL),1.618293610511627e-5,0.0013760270960649233,0.990847917943559,"Multi-instrument MVMR, 14 trans-pQTLs"

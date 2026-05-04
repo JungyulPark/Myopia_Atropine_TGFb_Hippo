@@ -1,0 +1,17 @@
+Compound,Target_PDB,Target_Name,Best_Score
+Atropine,3KFD,TGFb1R,-7.5
+Atropine,3KYS,YAP-TEAD,-7.9
+Atropine,5BRK,MOB1-LATS1,-7.6
+Atropine,5CXV,CHRM1_orthosteric,-9
+Caffeine,3KFD,TGFb1R,-6.2
+Caffeine,3KYS,YAP-TEAD,-5.2
+Caffeine,5BRK,MOB1-LATS1,-5.8
+Caffeine,5CXV,CHRM1_orthosteric,-6.6
+Scopolamine,3KFD,TGFb1R,-7.8
+Scopolamine,3KYS,YAP-TEAD,-7.7
+Scopolamine,5BRK,MOB1-LATS1,-7.4
+Scopolamine,5CXV,CHRM1_orthosteric,-9.4
+Tropicamide,3KFD,TGFb1R,-6.9
+Tropicamide,3KYS,YAP-TEAD,-6.7
+Tropicamide,5BRK,MOB1-LATS1,-6.9
+Tropicamide,5CXV,CHRM1_orthosteric,-7

@@ -1,0 +1,2 @@
+id,trait,coverage,ncase,group_name,year,mr,author,sex,qc_prior_to_upload,pmid,priority,population,unit,nsnp,sample_size,build,ncontrol,covariates,subcategory,category,ontology,doi,note,consortium,sd,study_design
+eqtl-a-ENSG00000105329,ENSG00000105329,NA,NA,public,2018,1,Vosa U,Males and Females,NA,NA,0,European,NA,17548,31470,HG19/GRCh37,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

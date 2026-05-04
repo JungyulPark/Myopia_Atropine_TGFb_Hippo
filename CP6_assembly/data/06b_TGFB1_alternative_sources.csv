@@ -1,0 +1,4 @@
+Source_ID,Description,N_SNPs_at_5e6,N_clumped,Top_SNP,Status
+eqtl-a-ENSG00000105329,eQTLGen blood (cis-eQTL),16,1,rs1963413,OK
+prot-a-2950,INTERVAL Sun 2018 pQTL,38,15,rs115592866,OK
+prot-c-3175_60_2,SomaLogic pQTL,NA,NA,NA,ERROR: argument is of length zero

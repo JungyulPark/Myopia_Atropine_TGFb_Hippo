@@ -1,0 +1,5 @@
+Compound,Scaffold,5CXV,3KYS,5BRK,3KFD,PPI_mean,Drug_like_at_PPI
+Atropine,Tropane,-9,-7.9,-7.6,-7.5,-7.67,3/3
+Scopolamine,Tropane,-9.4,-7.7,-7.4,-7.8,-7.63,3/3
+Tropicamide,Non-tropane (muscarinic),-7,-6.7,-6.9,-6.9,-6.83,0/3
+Caffeine,Non-tropane (xanthine),-6.6,-5.2,-5.8,-6.2,-5.73,0/3

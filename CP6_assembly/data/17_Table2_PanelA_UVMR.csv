@@ -1,0 +1,9 @@
+Gene,Module,Method,N_SNP,F_formatted,Beta_CI,P_formatted,Status
+TGFB1,TGFb-related,Wald ratio,1,27.2,"-0.0271 (-0.0451, -0.0091)",0.003,Significant
+LATS2,Hippo-YAP,IVW,2,338.1,"-0.0012 (-0.0048, 0.0025)",0.528,Null
+HIF1A,Hypoxia,IVW,4,154.8,"-0.0039 (-0.0092, 0.0015)",0.154,Null
+COMT,Dopamine,IVW,6,240.8,"-0.0017 (-0.0043, 0.0009)",0.191,Null
+CHRM3,Muscarinic,Wald ratio,1,21.3,"-0.0088 (-0.0293, 0.0118)",0.403,Null
+ADRA2A,Adrenergic,IVW,5,40.5,"0.0010 (-0.0063, 0.0082)",0.796,Null
+LOX,TGFb-related,Wald ratio,1,46.4,"0.0023 (-0.0114, 0.0160)",0.743,Null
+VEGFA,Hypoxia,IVW,5,N/A,"0.0005 (-0.0034, 0.0044)",0.805,Null

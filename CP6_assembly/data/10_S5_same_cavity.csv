@@ -1,0 +1,16 @@
+Compound,Target_PDB,Cavity_ID,Cavity_Volume,Vina_Score
+Atropine,5CXV,C2,1436,-8.8
+Atropine,3KYS,C1,1985,-7.9
+Atropine,5BRK,C1,1695,-7.6
+Atropine,3KFD,C1,4786,-7.5
+Scopolamine,3KYS,C1,1985,-7.7
+Scopolamine,5BRK,C1,1695,-7.4
+Scopolamine,3KFD,C1,4786,-7.2
+Tropicamide,5CXV,C2,1436,-7
+Tropicamide,3KYS,C1,1985,-6.6
+Tropicamide,5BRK,C1,1695,-6.9
+Tropicamide,3KFD,C1,4786,-6.1
+Caffeine,5CXV,C2,1436,-6.6
+Caffeine,3KYS,C1,1985,-5.2
+Caffeine,5BRK,C1,1695,-5.8
+Caffeine,3KFD,C1,4786,-5.2

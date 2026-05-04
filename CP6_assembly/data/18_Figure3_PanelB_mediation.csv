@@ -1,0 +1,4 @@
+Effect,Beta,CI_low,CI_high,P_value,Proportion,P_label,combined_label,Color_var
+Total,-0.0271,-0.0477,-0.0064,0.01,100.0%,P=0.010,P=0.010 (100.0%),Total
+Direct (height-adjusted),-0.0254,-0.0458,-0.005,0.015,93.8%,P=0.015,P=0.015 (93.8%),Direct
+Indirect (via height),-0.0017,-0.0027,-7e-4,0.001,6.2%,P=0.001,P=0.001 (6.2%),Indirect

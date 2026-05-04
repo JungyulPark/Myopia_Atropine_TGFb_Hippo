@@ -1,0 +1,3 @@
+id.exposure,chr.exposure,pos.exposure,SNP,effect_allele.exposure,other_allele.exposure,eaf.exposure,beta.exposure,se.exposure,pval.exposure,samplesize.exposure,exposure,mr_keep.exposure,pval_origin.exposure,data_source.exposure
+eqtl-a-ENSG00000150457,13,21648530,rs80327562,G,C,0.0926408,0.46436500000000003,0.0201528,1.76198e-117,31559,ENSG00000150457 || id:eqtl-a-ENSG00000150457,TRUE,reported,igd
+eqtl-a-ENSG00000150457,13,21605560,rs9552332,G,A,0.0442453,0.347038,0.0287948,1.89278e-33,31236,ENSG00000150457 || id:eqtl-a-ENSG00000150457,TRUE,reported,igd

@@ -32,3 +32,11 @@ CP2/data/GSE223681/
 *.cache
 *.tmp
 ~$*
+
+# Exclude generated figures and docs
+*.docx
+*.png
+*.pdf
+*.jpg
+scratch/
+logs/

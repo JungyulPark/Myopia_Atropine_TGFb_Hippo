@@ -1,0 +1,5 @@
+Note_type,Detail
+Gene-symbol mapping correction,"Initial pipeline used ENSG00000150768 (DLAT) for LATS2; corrected to ENSG00000150457. Re-analysis (IVW with 2 SNPs, F = 338.1) yielded null evidence."
+Insufficient cis-eQTL instruments (p < 5e-6),"LATS1, YAP1, TEAD1, WWTR1 (tissue-specific eQTL limitation); reported as Hippo pathway gene-level limitation."
+Single instrument limitation (TGFB1),"TGFB1 cis-eQTL provides 1 SNP at p < 5e-8; standard sensitivity tests (MR-Egger, weighted median) not applicable."
+Mediation analysis method,Direct/indirect effect 95% CIs derived via delta method (Taylor series expansion) implemented in msm R package.

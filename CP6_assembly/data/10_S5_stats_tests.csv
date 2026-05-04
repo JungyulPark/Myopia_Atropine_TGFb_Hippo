@@ -1,0 +1,13 @@
+Test,Result
+"Welch t-test (Tropane vs Non-tropane, PPI sites)",
+  - Mean Tropane PPI,-7.65 kcal/mol (n=6)
+  - Mean Non-tropane PPI,-6.28 kcal/mol (n=6)
+  - Mean difference (95% CI),"-1.37 [-2.08, -0.65]"
+  - t-statistic,-4.71 (df=5.74)
+  - P-value,0.004
+  - Cohen's d,-2.72 (large effect)
+Drug-like threshold pass rate (PPI sites only),
+  - Atropine,3/3 (100%)
+  - Scopolamine,3/3 (100%)
+  - Tropicamide,0/3 (0%)
+  - Caffeine,0/3 (0%)
