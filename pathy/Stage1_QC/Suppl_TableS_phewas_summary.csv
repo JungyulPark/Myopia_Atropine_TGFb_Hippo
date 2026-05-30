@@ -1,0 +1,6 @@
+gene,rsid,tier,direct_hits,direct_eye,region_traits,region_eye_traits,region_noneye_traits,pleiotropy_flag
+RDH5,rs56108400,A,1,1,30,26,4,LOW
+CD55,rs891376,A,0,0,23,5,18,YES
+CTNNB1,rs1722846,B,1,0,22,5,17,YES
+FBN1,rs924816,B,0,0,85,7,78,YES
+TGFB1,rs1963413,B,1,0,104,2,102,YES

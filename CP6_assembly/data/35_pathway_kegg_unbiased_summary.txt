@@ -1,0 +1,53 @@
+M-LIGHT Phase A3-0 - Unbiased KEGG pathway proximity screen
+============================================================
+Date:       2026-05-06T10:12:12.573050
+Seed:       20260410
+N_PERM:     1000
+Pathways evaluated: 370
+
+Receptor source set (14 nodes):
+  Muscarinic     CHRM1    degree=15
+  Muscarinic     CHRM2    degree=14
+  Muscarinic     CHRM3    degree=8
+  Muscarinic     CHRM4    degree=8
+  Muscarinic     CHRM5    degree=6
+  Nicotinic      CHRNA3   degree=11
+  Nicotinic      CHRNA4   degree=17
+  Nicotinic      CHRNA7   degree=6
+  Nicotinic      CHRNB2   degree=14
+  Adrenergic     ADRA2A   degree=6
+  Adrenergic     ADRA2B   degree=4
+  Adrenergic     ADRA2C   degree=5
+  Dopaminergic   DRD1     degree=12
+  Dopaminergic   DRD2     degree=18
+
+=== TOP 15 PATHWAYS BY K* ===
+  rank  1  hsa05200      K*=129.833  P_dm=1.0000  FDR=2.06e-19  Pathways in cancer - Homo sapiens (human)
+  rank  2  hsa04519      K*=129.500  P_dm=1.0000  FDR=7.03e-10  Cadherin signaling - Homo sapiens (human)
+  rank  3  hsa05163      K*=94.583  P_dm=1.0000  FDR=7.05e-17  Human cytomegalovirus infection - Homo sapiens (human)
+  rank  4  hsa05161      K*=93.583  P_dm=1.0000  FDR=2.00e-20  Hepatitis B - Homo sapiens (human)
+  rank  5  hsa05132      K*=93.417  P_dm=1.0000  FDR=2.05e-16  Salmonella infection - Homo sapiens (human)
+  rank  6  hsa04933      K*=92.917  P_dm=1.0000  FDR=1.46e-21  AGE-RAGE signaling pathway in diabetic complications - Homo sapiens (human)
+  rank  7  hsa05417      K*=92.083  P_dm=1.0000  FDR=3.62e-17  Lipid and atherosclerosis - Homo sapiens (human)
+  rank  8  hsa04668      K*=91.833  P_dm=1.0000  FDR=4.02e-19  TNF signaling pathway - Homo sapiens (human)
+  rank  9  hsa05167      K*=87.417  P_dm=1.0000  FDR=2.38e-16  Kaposi sarcoma-associated herpesvirus infection - Homo sapiens (human)
+  rank 10  hsa05022      K*=87.083  P_dm=1.0000  FDR=2.38e-16  Pathways of neurodegeneration - multiple diseases - Homo sapiens (human)
+  rank 11  hsa04010      K*=87.000  P_dm=1.0000  FDR=5.83e-14  MAPK signaling pathway - Homo sapiens (human)
+  rank 12  hsa05165      K*=85.500  P_dm=1.0000  FDR=2.11e-13  Human papillomavirus infection - Homo sapiens (human)
+  rank 13  hsa05152      K*=84.417  P_dm=1.0000  FDR=1.03e-16  Tuberculosis - Homo sapiens (human)
+  rank 14  hsa05010      K*=83.500  P_dm=1.0000  FDR=2.05e-16  Alzheimer disease - Homo sapiens (human)
+  rank 15  hsa05166      K*=83.333  P_dm=1.0000  FDR=1.41e-15  Human T-cell leukemia virus 1 infection - Homo sapiens (human)
+
+=== HIPPO SIGNALING (hsa04390) RANK ===
+  K* rank          : 30 / 370
+  K* observed      : 69.083
+  Null K* mean (SD): 123.062 (6.775)
+  P_degmatched     : 1.0000
+  Hypergeometric P : 5.98e-03
+  Hypergeometric FDR: 1.30e-02
+  n_overlap_47     : 3
+
+=== DECISION (paste back to chat) ===
+  Hippo K* rank: 30   ->   PIVOT to multi-pathway convergence (Hippo top-30)
+
+Open the full CSV (35_pathway_kegg_unbiased.csv) for manuscript narrative.

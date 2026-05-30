@@ -1,0 +1,71 @@
+M-LIGHT Phase A3-Q1d - Bayesian colocalization summary
+============================================================
+Date: 2026-05-06 16:54:33
+Cis window: +-500 kb
+Priors: p1=p2=1e-4, p12=1e-5 (default)
+
+Interpretation thresholds:
+  PP.H4 > 0.75  : strong evidence of shared causal variant
+  PP.H4 > 0.5   : moderate evidence of shared causal variant
+  PP.H1 > 0.5   : distinct variants in eQTL vs myopia (like TGFB1)
+  otherwise     : ambiguous (low power or no clear signal)
+
+===== PER-ANCHOR RESULTS =====
+  CTNNB1 (chr 3, 2253 shared SNPs, 2253 coloc nsnps):
+    PP.H0 (no signal)              = 0.0000
+    PP.H1 (eQTL only)              = 0.1962
+    PP.H2 (myopia only)            = 0.0000
+    PP.H3 (distinct variants)      = 0.7672
+    PP.H4 (shared causal variant)  = 0.0366
+    lead SNP (max PP.H4)           = rs1722846
+    INTERPRETATION                 = ambiguous
+
+  CD55 (chr 1, 2061 shared SNPs, 2061 coloc nsnps):
+    PP.H0 (no signal)              = 0.0000
+    PP.H1 (eQTL only)              = 0.1030
+    PP.H2 (myopia only)            = 0.0000
+    PP.H3 (distinct variants)      = 0.0963
+    PP.H4 (shared causal variant)  = 0.8006
+    lead SNP (max PP.H4)           = rs891376
+    INTERPRETATION                 = strong_shared
+
+  RDH5 (chr 12, 1728 shared SNPs, 1728 coloc nsnps):
+    PP.H0 (no signal)              = 0.0000
+    PP.H1 (eQTL only)              = 0.0000
+    PP.H2 (myopia only)            = 0.0000
+    PP.H3 (distinct variants)      = 0.0091
+    PP.H4 (shared causal variant)  = 0.9909
+    lead SNP (max PP.H4)           = rs56108400
+    INTERPRETATION                 = strong_shared
+
+  FBN1 (chr 15, 1513 shared SNPs, 1513 coloc nsnps):
+    PP.H0 (no signal)              = 0.0000
+    PP.H1 (eQTL only)              = 0.7016
+    PP.H2 (myopia only)            = 0.0000
+    PP.H3 (distinct variants)      = 0.1337
+    PP.H4 (shared causal variant)  = 0.1647
+    lead SNP (max PP.H4)           = rs924816
+    INTERPRETATION                 = distinct_variants
+
+  TGFB1 (chr 19, 2696 shared SNPs, 2696 coloc nsnps):
+    PP.H0 (no signal)              = 0.0281
+    PP.H1 (eQTL only)              = 0.9443
+    PP.H2 (myopia only)            = 0.0003
+    PP.H3 (distinct variants)      = 0.0096
+    PP.H4 (shared causal variant)  = 0.0178
+    lead SNP (max PP.H4)           = rs1963413
+    INTERPRETATION                 = distinct_variants
+
+===== MANUSCRIPT IMPLICATIONS =====
+Strong shared-variant colocalization : 2 genes
+  -> CD55, RDH5
+Moderate shared                      : 0 genes
+Distinct variants (PP.H1 > 0.5)      : 2 genes
+  -> FBN1, TGFB1  (interpret like TGFB1)
+
+Framing guidance:
+  Anchors with PP.H4 > 0.5 strengthen the causal claim.
+  Anchors with PP.H1 dominant should be honestly disclosed in the
+  same way as TGFB1: 'MR signal supported, but the eQTL and myopia
+  signals at this locus appear driven by distinct variants in LD.'
+  This is a limitation of single-tissue eQTLGen, not an MR refutation.

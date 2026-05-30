@@ -1,0 +1,5 @@
+variant,url,http,n_rows
+bare_ENSG,https://www.ebi.ac.uk/eqtl/api/v2/datasets/QTD000216/associations?gene_id=ENSG00000105329&size=10,400,1
+molecular_trait_id,https://www.ebi.ac.uk/eqtl/api/v2/datasets/QTD000216/associations?molecular_trait_id=ENSG00000105329&size=10,400,1
+pos_range,https://www.ebi.ac.uk/eqtl/api/v2/datasets/QTD000216/associations?chromosome=19&pos_start=41736812&pos_end=41936812&size=10,200,10
+versioned_ENSG,https://www.ebi.ac.uk/eqtl/api/v2/datasets/QTD000216/associations?molecular_trait_id=ENSG00000105329.20&size=10,400,1

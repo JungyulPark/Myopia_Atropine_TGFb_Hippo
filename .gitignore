@@ -28,6 +28,15 @@ config_secret.R
 CP2/data/GSE228370/
 CP2/data/GSE223681/
 
+# Raw data - too large for GitHub
+raw_data/GWAS_Catalog/gwas_catalog_full.tsv
+raw_data/GWAS_Catalog/gwas_catalog_full.zip
+pathy/Day2_Replication/Tedja2018_Stage3_sumstats.txt
+
+# Binary R data files
+*.rds
+*.RDS
+
 # Temporary
 *.cache
 *.tmp

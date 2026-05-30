@@ -1,0 +1,241 @@
+M-LIGHT Phase A3-Q1 v3 - Two-tier expanded MR (FINAL)
+============================================================
+Date: 2026-05-06 15:45:13
+Pre-specified rules: LOCKED 2026-05-06
+
+Candidate sources:
+  S1 GWAS Catalog        : 2302
+  S2 CTD high-confidence : 909
+  S3 Scleral curated     : 72
+  Total dedup            : 3159
+  Instrument available   : 1709
+
+===== TIER 1 PRIMARY (multi-source OR S3 curated) =====
+  Genes tested      : 117
+  Bonferroni alpha  : 4.274e-04
+  MR results        : 112
+  Bonferroni-passing: 4
+  Nominal P<0.05    : 15
+
+  Top 10 by P:
+    RDH5         n=2  beta=0.0089  P=1.20e-06  bonf=PASS
+    CD55         n=5  beta=-0.0028  P=3.57e-05  bonf=PASS
+    CTNNB1       n=3  beta=-0.0055  P=4.43e-05  bonf=PASS
+    FBN1         n=1  beta=0.0075  P=3.31e-04  bonf=PASS
+    RPS15A       n=6  beta=-0.0027  P=8.38e-04  bonf=fail
+    FADS1        n=4  beta=0.0034  P=4.05e-03  bonf=fail
+    UBA7         n=2  beta=0.0020  P=4.35e-03  bonf=fail
+    MED1         n=1  beta=0.0072  P=6.71e-03  bonf=fail
+    SMAD4        n=1  beta=0.0063  P=7.79e-03  bonf=fail
+    SLC7A6       n=2  beta=-0.0028  P=8.15e-03  bonf=fail
+
+  T1 STRONG SECONDARY ANCHORS:
+    CD55
+      UKB beta=-0.0028 P=3.57e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.9815
+      CREAM R beta=0.0418 P=1.51e-07
+      CREAM L beta=0.0412 P=5.15e-10
+      Directional consistency: TRUE
+    CTNNB1
+      UKB beta=-0.0055 P=4.43e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.4957
+      CREAM R beta=0.0588 P=2.49e-08
+      CREAM L beta=0.0604 P=1.14e-08
+      Directional consistency: TRUE
+    FBN1
+      UKB beta=0.0075 P=3.31e-04
+      Steiger correct: TRUE
+      Reverse MR P: 0.5753
+      CREAM R beta=-0.0669 P=3.92e-05
+      CREAM L beta=-0.0750 P=4.19e-06
+      Directional consistency: TRUE
+    RDH5
+      UKB beta=0.0089 P=1.20e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.3994
+      CREAM R beta=-0.1454 P=1.45e-15
+      CREAM L beta=-0.1440 P=1.52e-12
+      Directional consistency: TRUE
+
+===== TIER 2 SENSITIVITY (S1-only single-source) =====
+  Genes tested      : 1584
+  Bonferroni alpha  : 3.157e-05
+  MR results        : 1535
+  Bonferroni-passing: 21
+  Nominal P<0.05    : 211
+
+  Top 10 by P:
+    RBM39        n=1  beta=0.0218  P=1.62e-08  bonf=PASS
+    CENPM        n=1  beta=-0.0161  P=2.38e-07  bonf=PASS
+    SPACA3       n=1  beta=0.0131  P=2.70e-07  bonf=PASS
+    H2BC4        n=3  beta=0.0127  P=6.25e-07  bonf=PASS
+    ERGIC3       n=1  beta=-0.0186  P=8.09e-07  bonf=PASS
+    CEP250       n=1  beta=-0.0125  P=1.17e-06  bonf=PASS
+    TMEM98       n=2  beta=0.0099  P=2.14e-06  bonf=PASS
+    GATAD2A      n=3  beta=0.0040  P=2.56e-06  bonf=PASS
+    SUGP1        n=1  beta=0.0340  P=3.04e-06  bonf=PASS
+    YJEFN3       n=1  beta=-0.0102  P=3.04e-06  bonf=PASS
+
+  T1 STRONG SECONDARY ANCHORS:
+    API5
+      UKB beta=0.0137 P=2.93e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.1336
+      CREAM R beta=-0.0866 P=7.17e-04
+      CREAM L beta=-0.0902 P=4.40e-04
+      Directional consistency: TRUE
+    BICC1
+      UKB beta=-0.0105 P=1.04e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.4476
+      CREAM R beta=0.1202 P=9.77e-11
+      CREAM L beta=0.1136 P=2.82e-05
+      Directional consistency: TRUE
+    CENPM
+      UKB beta=-0.0161 P=2.38e-07
+      Steiger correct: TRUE
+      Reverse MR P: 0.4492
+      CREAM R beta=0.1413 P=7.26e-09
+      CREAM L beta=0.1431 P=5.11e-09
+      Directional consistency: TRUE
+    CEP250
+      UKB beta=-0.0125 P=1.17e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.7738
+      CREAM R beta=0.1301 P=8.75e-11
+      CREAM L beta=0.1257 P=4.01e-10
+      Directional consistency: TRUE
+    ERGIC3
+      UKB beta=-0.0186 P=8.09e-07
+      Steiger correct: TRUE
+      Reverse MR P: 0.4487
+      CREAM R beta=0.2037 P=3.47e-12
+      CREAM L beta=0.2102 P=8.08e-13
+      Directional consistency: TRUE
+    GATAD2A
+      UKB beta=0.0040 P=2.56e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.4424
+      CREAM R beta=-0.0386 P=5.22e-08
+      CREAM L beta=-0.0345 P=1.66e-06
+      Directional consistency: TRUE
+    H2BC4
+      UKB beta=0.0127 P=6.25e-07
+      Steiger correct: TRUE
+      Reverse MR P: 0.4453
+      CREAM R beta=-0.1665 P=9.74e-06
+      CREAM L beta=-0.1501 P=6.87e-08
+      Directional consistency: TRUE
+    IKZF3
+      UKB beta=-0.0048 P=3.05e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.4596
+      CREAM R beta=0.0351 P=1.09e-05
+      CREAM L beta=0.0460 P=8.82e-09
+      Directional consistency: TRUE
+    MYBPC3
+      UKB beta=0.0033 P=1.05e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.9460
+      CREAM R beta=-0.0280 P=1.75e-06
+      CREAM L beta=-0.0282 P=1.53e-06
+      Directional consistency: TRUE
+    NDUFA13
+      UKB beta=0.0145 P=3.12e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.6484
+      CREAM R beta=-0.1476 P=1.06e-09
+      CREAM L beta=-0.1398 P=8.10e-09
+      Directional consistency: TRUE
+    PSMC3
+      UKB beta=-0.0127 P=1.21e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.7140
+      CREAM R beta=0.0739 P=1.11e-03
+      CREAM L beta=0.0721 P=1.51e-03
+      Directional consistency: TRUE
+    RABEPK
+      UKB beta=-0.0038 P=2.51e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.1519
+      CREAM R beta=0.0376 P=7.09e-08
+      CREAM L beta=0.0353 P=4.59e-07
+      Directional consistency: TRUE
+    RBM39
+      UKB beta=0.0218 P=1.62e-08
+      Steiger correct: TRUE
+      Reverse MR P: 0.5754
+      CREAM R beta=-0.2094 P=2.96e-12
+      CREAM L beta=-0.2101 P=2.81e-12
+      Directional consistency: TRUE
+    ROMO1
+      UKB beta=0.0440 P=2.99e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.6008
+      CREAM R beta=-0.4510 P=4.41e-08
+      CREAM L beta=-0.4307 P=1.84e-07
+      Directional consistency: TRUE
+    SPACA3
+      UKB beta=0.0131 P=2.70e-07
+      Steiger correct: TRUE
+      Reverse MR P: 0.7808
+      CREAM R beta=-0.1195 P=1.56e-09
+      CREAM L beta=-0.1315 P=3.62e-11
+      Directional consistency: TRUE
+    SREBF2
+      UKB beta=0.0307 P=1.05e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.4387
+      CREAM R beta=-0.1873 P=5.75e-04
+      CREAM L beta=-0.2391 P=1.15e-05
+      Directional consistency: TRUE
+    SUGP1
+      UKB beta=0.0340 P=3.04e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.8593
+      CREAM R beta=-0.3494 P=7.17e-10
+      CREAM L beta=-0.3299 P=6.49e-09
+      Directional consistency: TRUE
+    TMEM258
+      UKB beta=0.0060 P=1.76e-05
+      Steiger correct: TRUE
+      Reverse MR P: 0.9160
+      CREAM R beta=-0.0352 P=1.31e-03
+      CREAM L beta=-0.0464 P=2.40e-05
+      Directional consistency: TRUE
+    TMEM98
+      UKB beta=0.0099 P=2.14e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.5895
+      CREAM R beta=-0.1273 P=5.81e-15
+      CREAM L beta=-0.1287 P=3.45e-15
+      Directional consistency: TRUE
+    TSSK6
+      UKB beta=0.0127 P=3.56e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.9958
+      CREAM R beta=-0.1320 P=5.71e-10
+      CREAM L beta=-0.1237 P=6.80e-09
+      Directional consistency: TRUE
+    YJEFN3
+      UKB beta=-0.0102 P=3.04e-06
+      Steiger correct: TRUE
+      Reverse MR P: 0.5655
+      CREAM R beta=0.1046 P=7.17e-10
+      CREAM L beta=0.0988 P=6.49e-09
+      Directional consistency: TRUE
+
+===== DECISION (pre-specified) =====
+  T1 anchors in primary tier  -> Title revision considered.
+  T1 anchors in sensitivity   -> Discussion / Suppl only.
+  No T1 anchors               -> Option D framing (TGFB1 sole).
+
+Outputs in:
+  C:/Projectbulid/Myopia/CP6_assembly/data
+  - 38_expanded_mr_results_tier1_primary.csv
+  - 38_expanded_mr_results_tier2_sensitivity.csv
+  - 39_validated_hits_tier1.csv (if any)
+  - 39_validated_hits_tier2.csv (if any)
+  - A3Q1_summary.txt (this file)

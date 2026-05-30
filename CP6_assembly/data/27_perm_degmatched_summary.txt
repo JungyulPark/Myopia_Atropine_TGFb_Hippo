@@ -1,0 +1,38 @@
+M-LIGHT Phase A3-1 - Degree-matched permutation test
+============================================================
+Date:       2026-05-06T09:39:11.301352
+Seed:       20260410
+Iterations: 10000
+
+Receptor source set (14 nodes):
+  Muscarinic: CHRM1 (degree 15)
+  Muscarinic: CHRM2 (degree 14)
+  Muscarinic: CHRM3 (degree 8)
+  Muscarinic: CHRM4 (degree 8)
+  Muscarinic: CHRM5 (degree 6)
+  Nicotinic: CHRNA3 (degree 11)
+  Nicotinic: CHRNA4 (degree 17)
+  Nicotinic: CHRNA7 (degree 6)
+  Nicotinic: CHRNB2 (degree 14)
+  Adrenergic: ADRA2A (degree 6)
+  Adrenergic: ADRA2B (degree 4)
+  Adrenergic: ADRA2C (degree 5)
+  Dopaminergic: DRD1 (degree 12)
+  Dopaminergic: DRD2 (degree 18)
+
+Hippo target set (8 genes): LATS1, LATS2, YAP1, WWTR1, TEAD1, TEAD2, TEAD3, TEAD4
+
+Observed K  = 112
+Observed K* = 36.3333
+
+Null K  mean (SD) = 112.00 (0.00)
+Null K* mean (SD) = 60.2604 (3.6385)
+
+Empirical P (K, paths)        = 1.0000
+Empirical P (K*, combined)    = 1.0000
+
+Comparison vs unmatched permutation (original):
+  Unmatched P (paths)    = 0.010
+  Matched   P (paths)    = 1.0000
+  Unmatched P (combined) = 0.048
+  Matched   P (combined) = 1.0000

@@ -1,0 +1,45 @@
+Section,Field,Value,Source
+Layer 1,n_atropine_targets,128,CP-1 cp1_network_pharmacology.py
+Layer 1,n_myopia_genes,195,CTD/curated
+Layer 1,n_intersection,47,CP-1
+Layer 1,n_intersection_connected,44,STRING >=0.7
+Layer 1,C1_perm_P_paths,0.010,27_perm.py
+Layer 1,A3-1_degree_matched_K1,12,A3-1 result
+Layer 1,A3-1_null_mean_SD,60.26 / --,A3-1
+Layer 1,A3-0_KEGG_pathways_screened,370,28_pathway.py
+Layer 1,A3-0_Hippo_rank,30/370,A3-0
+Layer 1,A3-0_all_top30_P_dm,1.0000,A3-0
+Layer 2,TGFB1_beta_UKB,-0.027,Phase A2
+Layer 2,TGFB1_P_UKB,0.003,Phase A2
+Layer 2,TGFB1_F_stat,27.2,Phase A2
+Layer 2,TGFB1_CREAM_R_P,4.0e-4,Phase A2
+Layer 2,TGFB1_CREAM_L_P,2.3e-4,Phase A2
+Layer 2,TGFB1_coloc_PP.H4,0.018,A3-Q1d
+Layer 2,TGFB1_coloc_PP.H1,0.944,A3-Q1d
+Layer 2,TGFB1_MVMR_height_direct,93.8%,C2 MVMR
+Layer 2,TGFB1_MVMR_height_indirect,6.2%,C2 MVMR
+Layer 2,A3Q1_total_candidates,3159,A3-Q1 v3
+Layer 2,A3Q1_instrument_OK,1709,A3-Q1 v3
+Layer 2,Tier1_n_tested,117,A3-Q1 v3
+Layer 2,Tier1_Bonferroni_alpha,4.27e-4,A3-Q1 v3
+Layer 2,Tier1_Bonferroni_passing,4,A3-Q1 v3
+Layer 2,Tier2_n_tested,1584,A3-Q1 v3
+Layer 2,Tier2_Bonferroni_alpha,3.16e-5,A3-Q1 v3
+Layer 2,Tier2_Bonferroni_passing,21,A3-Q1 v3
+Layer 2,Tier2_LD_pruned_independent,11,A3-Q1b
+Layer 2,CD55_beta_UKB,-0.0028,A3-Q1 v3
+Layer 2,CD55_F_stat,1988,A3-Q1 v3
+Layer 2,CD55_coloc_PP.H4,0.801,A3-Q1d
+Layer 2,RDH5_beta_UKB,+0.0089,A3-Q1 v3
+Layer 2,RDH5_F_stat,814,A3-Q1 v3
+Layer 2,RDH5_coloc_PP.H4,0.991,A3-Q1d
+Layer 2,CTNNB1_beta_UKB,-0.0055,A3-Q1 v3
+Layer 2,CTNNB1_F_stat,454,A3-Q1 v3
+Layer 2,CTNNB1_coloc_PP.H3,0.767,A3-Q1d
+Layer 2,FBN1_beta_UKB,+0.0075,A3-Q1 v3
+Layer 2,FBN1_F_stat,543,A3-Q1 v3
+Layer 2,FBN1_coloc_PP.H1,0.702,A3-Q1d
+Layer 3,Atropine_5BRK,-7.6 kcal/mol,docking
+Layer 3,Atropine_CHRM1_5CXV,-9.0 kcal/mol,docking
+Layer 3,Tropane_vs_nontropane_P,0.004,docking
+Layer 3,Tropane_vs_nontropane_d,-2.72,docking

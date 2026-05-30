@@ -1,0 +1,23 @@
+FOOTNOTE for Table 2:
+
+Tier A: Bonferroni-pass MR + Steiger-correct + reverse MR null + CREAM directional
+  consistency + Bayesian colocalization PP.H4 > 0.75 under default priors.
+
+Tier B: Bonferroni-pass MR + Steiger-correct + reverse MR null + CREAM directional
+  consistency, but Bayesian colocalization indicates PP.H1 > 0.5 (distinct variants)
+  or prior-dependent classification.
+
+CD55 Tier A classification is prior-dependent: PP.H4 = 0.801 (default) -> 0.287
+  (conservative p12=1e-6) -> 0.976 (liberal p12=1e-4). Biological evidence
+  (PMID 38795684 Mol Immunol 2024) provides strong mechanistic support.
+
+RDH5 Tier A classification is robust across all tested priors:
+  PP.H4 = 0.916 (conservative) -> 0.991 (default) -> 0.999 (liberal).
+
+TGFB1 single instrument (rs1963413) precludes MR-Egger, weighted median, and
+  MR-PRESSO sensitivity analyses; addressed by Steiger directionality, reverse
+  MR (P=0.901), MVMR with height (Panel B), and CREAM independent replication.
+
+UKB outcome encoded positive-beta = myopia risk; CREAM SER encoded negative-beta
+  = myopic shift. Outcome-scale-aware effect direction interpretation: see
+  Methods Section 2.X and Day 1 verdict (pathy/Day1_RDH5_direction/verdict.md).

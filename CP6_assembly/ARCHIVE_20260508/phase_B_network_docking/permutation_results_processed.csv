@@ -1,0 +1,1001 @@
+pathway_id,pathway_name,n_genes,n_paths,mean_distance,min_distance,has_path,combined_score
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa05219,Bladder cancer,41,4,3,3,TRUE,1.3333333333333333
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa03060,Protein export,31,0,NA,Inf,FALSE,0
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00512,Mucin type O-glycan biosynthesis,36,0,NA,Inf,FALSE,0
+hsa00515,Mannose type O-glycan biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00120,Primary bile acid biosynthesis,17,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa00100,Steroid biosynthesis,20,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00900,Terpenoid backbone biosynthesis,23,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa04614,Renin-angiotensin system,23,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00900,Terpenoid backbone biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00350,Tyrosine metabolism,37,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00785,Lipoic acid metabolism,19,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00053,Ascorbate and aldarate metabolism,31,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00670,One carbon pool by folate,39,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa01250,Biosynthesis of nucleotide sugars,37,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa04614,Renin-angiotensin system,23,0,NA,Inf,FALSE,0
+hsa00670,One carbon pool by folate,39,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa00052,Galactose metabolism,32,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa00053,Ascorbate and aldarate metabolism,31,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa00740,Riboflavin metabolism,8,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa04973,Carbohydrate digestion and absorption,48,1,3,3,TRUE,0.3333333333333333
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa04960,Aldosterone-regulated sodium reabsorption,38,2,3,3,TRUE,0.6666666666666666
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa00100,Steroid biosynthesis,20,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa00052,Galactose metabolism,32,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa04973,Carbohydrate digestion and absorption,48,1,3,3,TRUE,0.3333333333333333
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00900,Terpenoid backbone biosynthesis,23,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa00410,beta-Alanine metabolism,31,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00052,Galactose metabolism,32,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa05219,Bladder cancer,41,4,3,3,TRUE,1.3333333333333333
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa00515,Mannose type O-glycan biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa04960,Aldosterone-regulated sodium reabsorption,38,2,3,3,TRUE,0.6666666666666666
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa00900,Terpenoid backbone biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa03060,Protein export,31,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00350,Tyrosine metabolism,37,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa01250,Biosynthesis of nucleotide sugars,37,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa04960,Aldosterone-regulated sodium reabsorption,38,2,3,3,TRUE,0.6666666666666666
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa00062,Fatty acid elongation,28,0,NA,Inf,FALSE,0
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa04614,Renin-angiotensin system,23,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa04973,Carbohydrate digestion and absorption,48,1,3,3,TRUE,0.3333333333333333
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00785,Lipoic acid metabolism,19,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa00350,Tyrosine metabolism,37,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00512,Mucin type O-glycan biosynthesis,36,0,NA,Inf,FALSE,0
+hsa00053,Ascorbate and aldarate metabolism,31,0,NA,Inf,FALSE,0
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa00410,beta-Alanine metabolism,31,0,NA,Inf,FALSE,0
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00120,Primary bile acid biosynthesis,17,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00785,Lipoic acid metabolism,19,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa00740,Riboflavin metabolism,8,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa05219,Bladder cancer,41,4,3,3,TRUE,1.3333333333333333
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa00740,Riboflavin metabolism,8,0,NA,Inf,FALSE,0
+hsa00350,Tyrosine metabolism,37,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa00053,Ascorbate and aldarate metabolism,31,0,NA,Inf,FALSE,0
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa00513,Various types of N-glycan biosynthesis,44,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa03060,Protein export,31,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa00100,Steroid biosynthesis,20,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa00532,Glycosaminoglycan biosynthesis,21,0,NA,Inf,FALSE,0
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00541,Biosynthesis of various nucleotide sugars,20,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa04973,Carbohydrate digestion and absorption,48,1,3,3,TRUE,0.3333333333333333
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa00120,Primary bile acid biosynthesis,17,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa04614,Renin-angiotensin system,23,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa03060,Protein export,31,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa04973,Carbohydrate digestion and absorption,48,1,3,3,TRUE,0.3333333333333333
+hsa00541,Biosynthesis of various nucleotide sugars,20,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00515,Mannose type O-glycan biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa01250,Biosynthesis of nucleotide sugars,37,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa00670,One carbon pool by folate,39,0,NA,Inf,FALSE,0
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa01250,Biosynthesis of nucleotide sugars,37,0,NA,Inf,FALSE,0
+hsa00670,One carbon pool by folate,39,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa00900,Terpenoid backbone biosynthesis,23,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00740,Riboflavin metabolism,8,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa00534,Glycosaminoglycan biosynthesis,24,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa00052,Galactose metabolism,32,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa04672,Intestinal immune network for IgA production,50,2,2.5,2,TRUE,0.8
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa00260,"Glycine, serine and threonine metabolism",41,0,NA,Inf,FALSE,0
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa00120,Primary bile acid biosynthesis,17,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa01210,2-Oxocarboxylic acid metabolism,33,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa00410,beta-Alanine metabolism,31,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa04973,Carbohydrate digestion and absorption,48,1,3,3,TRUE,0.3333333333333333
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00500,Starch and sucrose metabolism,36,0,NA,Inf,FALSE,0
+hsa00100,Steroid biosynthesis,20,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa00920,Sulfur metabolism,10,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa00040,Pentose and glucuronate interconversions,36,0,NA,Inf,FALSE,0
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa04960,Aldosterone-regulated sodium reabsorption,38,2,3,3,TRUE,0.6666666666666666
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa00360,Phenylalanine metabolism,16,0,NA,Inf,FALSE,0
+hsa00040,Pentose and glucuronate interconversions,36,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa00541,Biosynthesis of various nucleotide sugars,20,0,NA,Inf,FALSE,0
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa00470,D-Amino acid metabolism,6,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa00785,Lipoic acid metabolism,19,0,NA,Inf,FALSE,0
+hsa04950,Maturity onset diabetes of the young,26,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa00512,Mucin type O-glycan biosynthesis,36,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa00250,"Alanine, aspartate and glutamate metabolism",37,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa00100,Steroid biosynthesis,20,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa00785,Lipoic acid metabolism,19,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa04960,Aldosterone-regulated sodium reabsorption,38,2,3,3,TRUE,0.6666666666666666
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa05330,Allograft rejection,39,1,2,2,TRUE,0.5
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa05332,Graft-versus-host disease,45,3,2,2,TRUE,1.5
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa00062,Fatty acid elongation,28,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00541,Biosynthesis of various nucleotide sugars,20,0,NA,Inf,FALSE,0
+hsa00130,Ubiquinone and other terpenoid-quinone biosynthesis,12,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa00592,alpha-Linolenic acid metabolism,26,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa04614,Renin-angiotensin system,23,0,NA,Inf,FALSE,0
+hsa00040,Pentose and glucuronate interconversions,36,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa03273,Virion,17,0,NA,Inf,FALSE,0
+hsa04981,Folate transport and metabolism,31,0,NA,Inf,FALSE,0
+hsa00532,Glycosaminoglycan biosynthesis,21,0,NA,Inf,FALSE,0
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa00040,Pentose and glucuronate interconversions,36,0,NA,Inf,FALSE,0
+hsa00770,Pantothenate and CoA biosynthesis,21,0,NA,Inf,FALSE,0
+hsa03022,Basal transcription factors,44,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa00790,Folate biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa00730,Thiamine metabolism,15,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa03430,Mismatch repair,23,1,4,4,TRUE,0.25
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa00450,Selenocompound metabolism,17,0,NA,Inf,FALSE,0
+hsa03272,Virion,48,1,3,3,TRUE,0.3333333333333333
+hsa04216,Ferroptosis,42,1,3,3,TRUE,0.3333333333333333
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00040,Pentose and glucuronate interconversions,36,0,NA,Inf,FALSE,0
+hsa00053,Ascorbate and aldarate metabolism,31,0,NA,Inf,FALSE,0
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00601,Glycosphingolipid biosynthesis,28,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa03265,Virion,12,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00410,beta-Alanine metabolism,31,0,NA,Inf,FALSE,0
+hsa00515,Mannose type O-glycan biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00062,Fatty acid elongation,28,0,NA,Inf,FALSE,0
+hsa00670,One carbon pool by folate,39,0,NA,Inf,FALSE,0
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa00120,Primary bile acid biosynthesis,17,0,NA,Inf,FALSE,0
+hsa00620,Pyruvate metabolism,47,0,NA,Inf,FALSE,0
+hsa04710,Circadian rhythm,34,0,NA,Inf,FALSE,0
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa00062,Fatty acid elongation,28,0,NA,Inf,FALSE,0
+hsa00511,Other glycan degradation,18,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa00350,Tyrosine metabolism,37,0,NA,Inf,FALSE,0
+hsa01250,Biosynthesis of nucleotide sugars,37,0,NA,Inf,FALSE,0
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa00100,Steroid biosynthesis,20,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa00541,Biosynthesis of various nucleotide sugars,20,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,30,0,NA,Inf,FALSE,0
+hsa00340,Histidine metabolism,22,0,NA,Inf,FALSE,0
+hsa04964,Proximal tubule bicarbonate reclamation,23,0,NA,Inf,FALSE,0
+hsa01040,Biosynthesis of unsaturated fatty acids,27,0,NA,Inf,FALSE,0
+hsa00514,Other types of O-glycan biosynthesis,49,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa00330,Arginine and proline metabolism,50,1,3,3,TRUE,0.3333333333333333
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa00524,"Neomycin, kanamycin and gentamicin biosynthesis",5,0,NA,Inf,FALSE,0
+hsa01523,Antifolate resistance,30,4,2.25,2,TRUE,1.7777777777777777
+hsa00410,beta-Alanine metabolism,31,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa00380,Tryptophan metabolism,42,0,NA,Inf,FALSE,0
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa03264,Virion,6,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa00051,Fructose and mannose metabolism,35,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",6,0,NA,Inf,FALSE,0
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa04130,SNARE interactions in vesicular transport,33,0,NA,Inf,FALSE,0
+hsa00513,Various types of N-glycan biosynthesis,44,0,NA,Inf,FALSE,0
+hsa03030,DNA replication,36,2,4.5,4,TRUE,0.4444444444444444
+hsa04122,Sulfur relay system,8,0,NA,Inf,FALSE,0
+hsa03260,Virion,5,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa03440,Homologous recombination,41,0,NA,Inf,FALSE,0
+hsa04960,Aldosterone-regulated sodium reabsorption,38,2,3,3,TRUE,0.6666666666666666
+hsa03050,Proteasome,46,0,NA,Inf,FALSE,0
+hsa05144,Malaria,50,4,2.25,2,TRUE,1.7777777777777777
+hsa03410,Base excision repair,44,1,4,4,TRUE,0.25
+hsa00440,Phosphonate and phosphinate metabolism,6,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa02010,ABC transporters,45,0,NA,Inf,FALSE,0
+hsa00630,Glyoxylate and dicarboxylate metabolism,31,0,NA,Inf,FALSE,0
+hsa00410,beta-Alanine metabolism,31,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00591,Linoleic acid metabolism,30,0,NA,Inf,FALSE,0
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa00670,One carbon pool by folate,39,0,NA,Inf,FALSE,0
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00350,Tyrosine metabolism,37,0,NA,Inf,FALSE,0
+hsa04962,Vasopressin-regulated water reabsorption,44,0,NA,Inf,FALSE,0
+hsa00740,Riboflavin metabolism,8,0,NA,Inf,FALSE,0
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa04215,Apoptosis,32,3,3.3333333333333335,3,TRUE,0.8999999999999999
+hsa00520,Amino sugar and nucleotide sugar metabolism,38,0,NA,Inf,FALSE,0
+hsa00910,Nitrogen metabolism,17,0,NA,Inf,FALSE,0
+hsa05033,Nicotine addiction,41,19,2.210526315789474,1,TRUE,8.595238095238095
+hsa00062,Fatty acid elongation,28,0,NA,Inf,FALSE,0
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa04744,Phototransduction,29,0,NA,Inf,FALSE,0
+hsa03266,Virion,9,0,NA,Inf,FALSE,0
+hsa04940,Type I diabetes mellitus,44,2,2,2,TRUE,1
+hsa04930,Type II diabetes mellitus,47,4,2.75,2,TRUE,1.4545454545454546
+hsa04977,Vitamin digestion and absorption,26,0,NA,Inf,FALSE,0
+hsa00512,Mucin type O-glycan biosynthesis,36,0,NA,Inf,FALSE,0
+hsa04975,Fat digestion and absorption,43,0,NA,Inf,FALSE,0
+hsa01250,Biosynthesis of nucleotide sugars,37,0,NA,Inf,FALSE,0
+hsa00860,Porphyrin metabolism,46,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa03020,RNA polymerase,34,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00650,Butanoate metabolism,27,0,NA,Inf,FALSE,0
+hsa00220,Arginine biosynthesis,23,1,3,3,TRUE,0.3333333333333333
+hsa00020,Citrate cycle (TCA cycle),30,0,NA,Inf,FALSE,0
+hsa05216,Thyroid cancer,37,5,3.2,3,TRUE,1.5625
+hsa00232,Caffeine metabolism,6,0,NA,Inf,FALSE,0
+hsa05310,Asthma,32,1,2,2,TRUE,0.5
+hsa00280,"Valine, leucine and isoleucine degradation",48,0,NA,Inf,FALSE,0
+hsa00053,Ascorbate and aldarate metabolism,31,0,NA,Inf,FALSE,0
+hsa04980,Cobalamin transport and metabolism,18,0,NA,Inf,FALSE,0
+hsa05143,African trypanosomiasis,37,3,2,2,TRUE,1.5
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00430,Taurine and hypotaurine metabolism,17,0,NA,Inf,FALSE,0
+hsa00760,Nicotinate and nicotinamide metabolism,38,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa05219,Bladder cancer,41,4,3,3,TRUE,1.3333333333333333
+hsa00061,Fatty acid biosynthesis,18,0,NA,Inf,FALSE,0
+hsa00604,Glycosphingolipid biosynthesis,15,0,NA,Inf,FALSE,0
+hsa03450,Non-homologous end-joining,13,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa05340,Primary immunodeficiency,38,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa04136,Autophagy,32,0,NA,Inf,FALSE,0
+hsa00071,Fatty acid degradation,43,0,NA,Inf,FALSE,0
+hsa00531,Glycosaminoglycan degradation,19,0,NA,Inf,FALSE,0
+hsa00640,Propanoate metabolism,32,0,NA,Inf,FALSE,0
+hsa00750,Vitamin B6 metabolism,6,0,NA,Inf,FALSE,0
+hsa00533,Glycosaminoglycan biosynthesis,14,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa00030,Pentose phosphate pathway,31,0,NA,Inf,FALSE,0
+hsa00515,Mannose type O-glycan biosynthesis,23,0,NA,Inf,FALSE,0
+hsa00603,Glycosphingolipid biosynthesis,16,0,NA,Inf,FALSE,0
+hsa05030,Cocaine addiction,49,8,3.125,1,TRUE,2.56
+hsa04966,Collecting duct acid secretion,28,0,NA,Inf,FALSE,0

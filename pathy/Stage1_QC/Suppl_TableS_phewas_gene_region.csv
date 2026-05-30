@@ -1,0 +1,265 @@
+gene,trait,n_snps,min_pvalue,example_snps,is_eye_trait,match_type
+RDH5,Advanced age-related macular degeneration,1,4E-9,rs3138141,TRUE,same_gene_region
+RDH5,Refractive error,2,4E-12,rs3138144; rs3138142,TRUE,same_gene_region
+RDH5,Spherical equivalent,3,2E-57,rs3138142; rs3138144,TRUE,same_gene_region
+RDH5,High myopia,2,7E-12,rs3138142,TRUE,same_gene_region
+RDH5,Ocular disease,1,7E-14,rs3138142,TRUE,same_gene_region
+RDH5,Spherical equivalent (joint analysis main effects and education interaction),2,1E-8,rs3138142,TRUE,same_gene_region
+RDH5,Myopia,1,2E-51,rs3138141,TRUE,same_gene_region
+RDH5,Age-related eyesight deterioration (confirmatory factor analysis Factor 27),1,2E-29,rs3138142,TRUE,same_gene_region
+RDH5,Myopia (age of diagnosis),1,4E-42,rs3138141,TRUE,same_gene_region
+RDH5,Spherical equivalent or myopia (age of diagnosis),1,2E-43,rs3138141,TRUE,same_gene_region
+RDH5,Grade of retinal pigmentation,1,7E-14,rs3138142,TRUE,same_gene_region
+RDH5,Retinal detachment,1,5E-8,rs3138142,TRUE,same_gene_region
+RDH5,Hyperopia,1,2E-12,rs3138142,TRUE,same_gene_region
+RDH5,Low myopia vs hyperopia,1,4E-19,rs3138142,TRUE,same_gene_region
+RDH5,Macular thickness,1,9E-105,rs3138142,TRUE,same_gene_region
+RDH5,Age started wearing glasses (UKB data field 2217),1,2E-17,rs3138142,FALSE,same_gene_region
+RDH5,Retinal thickness (pixel 69_174),1,3E-125,rs3138142,TRUE,same_gene_region
+RDH5,Retinal thickness (functional principal component 4),1,1E-58,rs3138142,TRUE,same_gene_region
+RDH5,Axial length,2,6E-10,rs3138142,TRUE,same_gene_region
+RDH5,Age-related macular degeneration or COVID-19 hospitalization (MTAG),1,1E-9,rs3138141,TRUE,same_gene_region
+RDH5,Age-related macular degeneration or COVID-19 critical illness (MTAG),1,1E-9,rs3138141,TRUE,same_gene_region
+RDH5,Age-related macular degeneration or COVID-19 infection (MTAG),1,2E-9,rs3138141,TRUE,same_gene_region
+RDH5,Photoreceptor cell layer thickness phenotypes (MTAG),1,6E-60,rs3138142,FALSE,same_gene_region
+RDH5,Primary angle-closure glaucoma (MTAG),1,1E-58,rs3138142,TRUE,same_gene_region
+RDH5,Atrial fibrillation,1,4E-8,rs3138142,FALSE,same_gene_region
+RDH5,"Macular degeneration, dry (PheCode 362.21)",2,1E-14,rs3138141,TRUE,same_gene_region
+RDH5,Drusen (degenerative) of retina (PheCode 362.27),2,4E-12,rs3138141,TRUE,same_gene_region
+RDH5,Degeneration of macula and posterior pole of retina (PheCode 362.2),2,1E-14,rs3138141,TRUE,same_gene_region
+RDH5,Hypermetropia (PheCode 367.8),2,2E-23,rs3138142; rs3138141,FALSE,same_gene_region
+RDH5,Myopia (PheCode 367.1),2,2E-33,rs3138142,TRUE,same_gene_region
+CD55,Myopia,1,7E-14,rs28738985,TRUE,same_gene_region
+CD55,Glycated hemoglobin levels,1,2E-10,rs76922535,FALSE,same_gene_region
+CD55,Spherical equivalent (joint analysis main effects and education interaction),2,2E-8,rs891378,TRUE,same_gene_region
+CD55,Age-related eyesight deterioration (confirmatory factor analysis Factor 27),1,2E-13,rs28738985,TRUE,same_gene_region
+CD55,Complement decay-accelerating factor levels (CD55.5069.9.3),1,2E-42,rs12023811,FALSE,same_gene_region
+CD55,Spherical equivalent or myopia (age of diagnosis),1,3E-13,rs1858001,TRUE,same_gene_region
+CD55,Complement decay-accelerating factor levels,1,8E-18,rs116059019,FALSE,same_gene_region
+CD55,CD19 on IgD- CD38- B cell,1,2E-8,rs561252740,FALSE,same_gene_region
+CD55,Protein quantitative trait loci (liver),1,2E-10,rs28371669,FALSE,same_gene_region
+CD55,CR1 protein levels,5,1E-23,rs148389330; rs149963129; rs549101507,FALSE,same_gene_region
+CD55,CR2 protein levels,1,5E-201,rs61821111,FALSE,same_gene_region
+CD55,Nonsyndromic cleft palate,2,3E-10,rs140940107,FALSE,same_gene_region
+CD55,Vaginal microbiome MetaCyc pathway (FUCCAT-PWY|fucose degradation),5,3E-7,rs4844590; rs28738993; rs1507762,FALSE,same_gene_region
+CD55,Gut microbiome abundance (class Clostridium sensu stricto sp. (at 3 months) x Winter Birth (Dec-Feb) interaction,1,4E-8,rs74810716,FALSE,same_gene_region
+CD55,C4BPB protein levels,1,1E-12,rs28371670,FALSE,same_gene_region
+CD55,C1QL2 protein levels,1,8E-13,rs186323910,FALSE,same_gene_region
+CD55,CD55 protein levels,4,1E-37,rs142478061; rs144749971; rs1546430,FALSE,same_gene_region
+CD55,ADAMTS16 protein levels,1,7E-18,rs547625232,FALSE,same_gene_region
+CD55,Axial length,1,7E-10,rs1257728,TRUE,same_gene_region
+CD55,Complement receptor type 1 levels,1,3E-19,rs72757638,FALSE,same_gene_region
+CD55,Alzheimer’s disease polygenic risk score (upper quantile vs lower quantile),1,2E-8,rs77333453,FALSE,same_gene_region
+CD55,Bone mineral density variability,1,2E-9,rs114870176,FALSE,same_gene_region
+CD55,Hypermetropia (PheCode 367.8),1,9E-13,rs2661358,FALSE,same_gene_region
+CTNNB1,Refractive error,1,3E-27,rs12492279,TRUE,same_gene_region
+CTNNB1,Male-pattern baldness,1,4E-16,rs2293304,FALSE,same_gene_region
+CTNNB1,Height,6,1E-7,rs1722845; rs9813198; rs9859392,FALSE,same_gene_region
+CTNNB1,Cognitive performance (MTAG),1,1E-10,rs9813198,FALSE,same_gene_region
+CTNNB1,Self-reported math ability (MTAG),1,8E-12,rs9872276,FALSE,same_gene_region
+CTNNB1,Self-reported math ability,1,5E-9,rs1722846,FALSE,same_gene_region
+CTNNB1,Myopia,1,6E-9,rs6781242,TRUE,same_gene_region
+CTNNB1,Retinal vascular fractal dimension,1,9E-10,rs16339,TRUE,same_gene_region
+CTNNB1,Retinal vascular fractal density,1,2E-12,rs16339,TRUE,same_gene_region
+CTNNB1,Body size (confirmatory factor analysis Factor 21),1,2E-12,rs11713042,FALSE,same_gene_region
+CTNNB1,Highest math class taken (MTAG),1,4E-10,rs9872276,FALSE,same_gene_region
+CTNNB1,Protein quantitative trait loci (liver),1,2E-8,rs113957558,FALSE,same_gene_region
+CTNNB1,Whole body fat mass (UKB data field 23100),1,4E-9,rs9849022,FALSE,same_gene_region
+CTNNB1,Whole body fat free mass (UKB data field 23101),1,1E-11,rs768851053,FALSE,same_gene_region
+CTNNB1,Attention deficit hyperactivity disorder or autism spectrum disorder or intelligence (pleiotropy),1,2E-9,rs62258388,FALSE,same_gene_region
+CTNNB1,Body shape phenotype PC2,1,4E-15,rs6781242,FALSE,same_gene_region
+CTNNB1,Multi-trait sex score,1,5E-9,rs796562141,FALSE,same_gene_region
+CTNNB1,Forced expiratory volume (baseline),1,3E-9,rs1722845,FALSE,same_gene_region
+CTNNB1,Height (baseline),1,7E-19,rs1722845,FALSE,same_gene_region
+CTNNB1,Physical function (baseline),1,1E-13,rs1722845,FALSE,same_gene_region
+CTNNB1,Primary angle-closure glaucoma (MTAG),1,4E-11,rs12492279,TRUE,same_gene_region
+CTNNB1,Weight,1,2E-16,rs796562141,FALSE,same_gene_region
+FBN1,Blood protein levels,1,2E-11,rs117540572,FALSE,same_gene_region
+FBN1,Heel bone mineral density,1,1E-7,rs17748607,FALSE,same_gene_region
+FBN1,Systolic blood pressure x alcohol consumption interaction (2df test),1,2E-12,rs686861,FALSE,same_gene_region
+FBN1,Pulse pressure x alcohol consumption interaction (2df test),1,1E-29,rs627634,FALSE,same_gene_region
+FBN1,Spontaneous coronary artery dissection,2,2E-13,rs2015637; rs7174973,FALSE,same_gene_region
+FBN1,Central corneal thickness,2,3E-8,rs25458; rs8030753,FALSE,same_gene_region
+FBN1,Height,36,1E-12,rs200342067; rs12592845; rs4775769,FALSE,same_gene_region
+FBN1,Neutrophil percentage of white cells,1,3E-9,rs919129,FALSE,same_gene_region
+FBN1,Refractive error,1,3E-24,rs2017765,TRUE,same_gene_region
+FBN1,Spherical equivalent,1,9E-12,rs11855195,TRUE,same_gene_region
+FBN1,Corneal curvature,3,1E-7,rs9806595,FALSE,same_gene_region
+FBN1,Systolic blood pressure,6,1E-10,rs1018148; rs4775769; rs1036477,FALSE,same_gene_region
+FBN1,Diastolic blood pressure,3,2E-10,rs60317590; rs4775762; rs683282,FALSE,same_gene_region
+FBN1,Pulse pressure,12,1E-22,rs1818275; rs1036477; rs1678981,FALSE,same_gene_region
+FBN1,Thoracic aortic aneurysms and dissections,1,6E-13,rs1036476,FALSE,same_gene_region
+FBN1,"Intracranial, abdominal aortic or thoracic aortic aneurysm (pleiotropy)",1,1E-8,rs595244,FALSE,same_gene_region
+FBN1,Lung function (FEV1/FVC),1,6E-11,rs17462641,FALSE,same_gene_region
+FBN1,Carotid intima-media thickness (MTAG),1,5E-10,rs7170686,FALSE,same_gene_region
+FBN1,Ascending aorta diameter,2,2E-14,rs595244; rs1036477,FALSE,same_gene_region
+FBN1,Systolic blood pressure (MTAG),1,4E-13,rs4775769,FALSE,same_gene_region
+FBN1,Skin reflectance (Melanin index),2,2E-7,rs16960981; rs17430375,FALSE,same_gene_region
+FBN1,Waist circumference adjusted for body mass index,4,1E-10,rs1820489; rs4775760; rs12592845,FALSE,same_gene_region
+FBN1,Thoracic aortic aneurysms,1,5E-7,rs689304,FALSE,same_gene_region
+FBN1,Corneal resistance factor,1,4E-8,rs1871485,FALSE,same_gene_region
+FBN1,Spherical equivalent (joint analysis main effects and education interaction),2,2E-9,rs8023401,TRUE,same_gene_region
+FBN1,Hip circumference adjusted for BMI,1,5E-8,rs595244,FALSE,same_gene_region
+FBN1,Neutrophils and lymphocytes in blood (confirmatory factor analysis Factor 35),1,3E-11,rs919129,FALSE,same_gene_region
+FBN1,Body size (confirmatory factor analysis Factor 21),1,3E-12,rs12592845,FALSE,same_gene_region
+FBN1,Carotid intima media thickness (minimum),1,7E-11,rs2455925,FALSE,same_gene_region
+FBN1,Carotid intima media thickness (maximum),1,3E-7,rs2455925,FALSE,same_gene_region
+FBN1,Spherical equivalent or myopia (age of diagnosis),1,6E-9,rs34539187,TRUE,same_gene_region
+FBN1,Cortical surface area,1,7E-10,rs7184016,FALSE,same_gene_region
+FBN1,Central corneal thickness (MTAG),1,4E-10,rs1871485,FALSE,same_gene_region
+FBN1,Cortical thickness,1,5E-12,rs920184,FALSE,same_gene_region
+FBN1,Corneal resistance factor (MTAG),1,2E-11,rs1871485,FALSE,same_gene_region
+FBN1,Aortic aneurysm,1,9E-10,rs1036476,FALSE,same_gene_region
+FBN1,Ascending aorta maximum area,2,1E-12,rs689304; rs1036477,FALSE,same_gene_region
+FBN1,Ascending aorta minimum area,3,2E-11,rs1848050; rs10744953,FALSE,same_gene_region
+FBN1,Intraocular pressure,1,1E-8,rs545317462,TRUE,same_gene_region
+FBN1,Macular thickness,1,3E-10,rs4775761,TRUE,same_gene_region
+FBN1,Serum levels of protein DUT,1,6E-19,rs76539098,FALSE,same_gene_region
+FBN1,Standing height (UKB data field 50),2,1E-35,rs12592845; rs8026752,FALSE,same_gene_region
+FBN1,Serum selenium levels,1,6E-7,rs7175415,FALSE,same_gene_region
+FBN1,Descending thoracic aortic diameter,2,2E-8,rs1678983; rs17352842,FALSE,same_gene_region
+FBN1,Ascending thoracic aortic diameter,2,2E-16,rs1036477; rs2118181,FALSE,same_gene_region
+FBN1,LTBP2 protein levels,1,5E-18,rs7170686,FALSE,same_gene_region
+FBN1,Descending aorta maximum area (MTAG),1,1E-12,rs1036477,FALSE,same_gene_region
+FBN1,Descending aorta maximum area,1,5E-13,rs2118181,FALSE,same_gene_region
+FBN1,Ascending aorta maximum area (MTAG),1,1E-16,rs1036477,FALSE,same_gene_region
+FBN1,Descending aorta diameter,1,3E-9,rs17352842,FALSE,same_gene_region
+FBN1,Bone mineral density mean,1,7E-11,rs78141811,FALSE,same_gene_region
+FBN1,Abdominal aortic aneurysm,1,8E-11,rs363820,FALSE,same_gene_region
+FBN1,Vertex-wise sulcal depth,1,2E-9,rs4775762,FALSE,same_gene_region
+FBN1,Lymphocyte count,1,9E-9,rs11636311,FALSE,same_gene_region
+FBN1,Vertex-wise cortical thickness,1,2E-14,rs2306352,FALSE,same_gene_region
+FBN1,Vertex-wise cortical surface area,1,1E-8,rs7171330,FALSE,same_gene_region
+FBN1,Body size or adipose distribution (multivariate analysis),1,1E-29,rs1678981,FALSE,same_gene_region
+FBN1,Facial appearance,1,3E-8,rs78520578,FALSE,same_gene_region
+FBN1,Multi-trait sex score,1,5E-10,rs10519170,FALSE,same_gene_region
+FBN1,Pulse pressure x low social support interaction (2df test),1,1E-8,rs686861,FALSE,same_gene_region
+FBN1,Pelvic height,1,2E-9,rs16961046,FALSE,same_gene_region
+FBN1,Body shape phenotype PC2,2,1E-17,rs8042740; rs4775769,FALSE,same_gene_region
+FBN1,Suicide attempts,3,2E-8,rs199633759; rs77378519; rs57790277,FALSE,same_gene_region
+FBN1,Blood pressure (pleiotropy model 1 DBP adjusted for estimated causal effects x SBP),1,1E-10,rs11857977,FALSE,same_gene_region
+FBN1,Blood pressure (pleiotropy model 2 SBP adjusted for estimated causal effects x DBP),1,9E-11,rs11857977,FALSE,same_gene_region
+FBN1,Height (standard GWA),2,2E-14,rs1036477; rs79943855,FALSE,same_gene_region
+FBN1,Body shape phenotype PC3,1,3E-12,rs4775762,FALSE,same_gene_region
+FBN1,Body surface area,1,7E-9,rs683282,FALSE,same_gene_region
+FBN1,Hip shape mode 7,1,5E-8,rs16960886,FALSE,same_gene_region
+FBN1,ICD10 127.0 pulmonary arterial hypertension,1,4E-8,rs147444776,FALSE,same_gene_region
+FBN1,Height (baseline),4,1E-29,rs184550156; rs79943855; rs17456936,FALSE,same_gene_region
+FBN1,"diastolic blood pressure (DBP, mean, inv-normal transformed)",1,3E-19,rs625034,FALSE,same_gene_region
+FBN1,"diastolic blood pressure (DBP, minimum, inv-normal transformed)",1,4E-12,rs625034,FALSE,same_gene_region
+FBN1,"height (minimum, inv-normal transformed)",2,2E-21,rs8042197; rs1820489,FALSE,same_gene_region
+FBN1,"Height (maximum, inv-normal transformed)",2,4E-23,rs1820489,FALSE,same_gene_region
+FBN1,"height (mean, inv-normal transformed)",2,5E-23,rs1820489,FALSE,same_gene_region
+FBN1,Physical function (baseline),3,2E-10,rs184550156; rs8042740; rs63337565,FALSE,same_gene_region
+FBN1,Forced vital capacity (FVC),1,4E-11,rs4410024,FALSE,same_gene_region
+FBN1,Primary angle-closure glaucoma (MTAG),1,2E-9,rs11855195,TRUE,same_gene_region
+FBN1,Benign nodular goiter,1,2E-10,rs543408591,FALSE,same_gene_region
+FBN1,"What is your height? (cm, inv-normal transformed)",1,2E-16,rs8042197,FALSE,same_gene_region
+FBN1,"systolic blood pressure (SBP, mean, inv-normal transformed)",2,3E-31,rs1018148,FALSE,same_gene_region
+FBN1,"systolic blood pressure (SBP, maximum, inv-normal transformed)",1,4E-19,rs1018148,FALSE,same_gene_region
+FBN1,Aortic aneurysm (PheCode 442.1),1,2E-12,rs655015,FALSE,same_gene_region
+FBN1,Other aneurysm (PheCode 442),1,2E-12,rs655015,FALSE,same_gene_region
+TGFB1,Coronary artery disease,9,1E-14,rs73045269; rs4803455; rs12980942,FALSE,same_gene_region
+TGFB1,Blood protein levels,3,1E-84,rs1800470,FALSE,same_gene_region
+TGFB1,Migraine,1,8E-7,rs4803455,FALSE,same_gene_region
+TGFB1,Migraine and/or pulse pressure,1,1E-17,rs1800470,FALSE,same_gene_region
+TGFB1,Hematuria (mild),1,9E-8,rs56254331,FALSE,same_gene_region
+TGFB1,Hematuria,1,1E-11,rs56254331,FALSE,same_gene_region
+TGFB1,Hematuria (moderate to severe),1,2E-9,rs56254331,FALSE,same_gene_region
+TGFB1,Osteoarthritis of the hip or knee,2,3E-12,rs75621460,FALSE,same_gene_region
+TGFB1,Osteoarthritis,8,1E-16,rs75621460; rs146652543,FALSE,same_gene_region
+TGFB1,Platelet count,3,2E-10,rs73045269; rs56254331,FALSE,same_gene_region
+TGFB1,Myocardial infarction,3,5E-10,rs73045269; rs2288873; rs11466359,FALSE,same_gene_region
+TGFB1,Male-pattern baldness,1,1E-13,rs1800472,FALSE,same_gene_region
+TGFB1,Urinary albumin-to-creatinine ratio,3,2E-10,rs15052; rs56254331,FALSE,same_gene_region
+TGFB1,Pulse pressure,2,1E-14,rs4803455; rs1800470,FALSE,same_gene_region
+TGFB1,Preterm birth (maternal effect),1,5E-7,rs11466328,FALSE,same_gene_region
+TGFB1,"Coronary artery disease (myocardial infarction, percutaneous transluminal coronary angioplasty, coronary artery bypass grafting, angina or chromic ischemic heart disease)",1,4E-8,rs8108632,TRUE,same_gene_region
+TGFB1,Apolipoprotein A1 levels,1,4E-11,rs15052,FALSE,same_gene_region
+TGFB1,HDL cholesterol levels,1,2E-10,rs15052,FALSE,same_gene_region
+TGFB1,Diastolic blood pressure (MTAG),1,2E-8,rs56254331,FALSE,same_gene_region
+TGFB1,Coronary artery disease (MTAG),2,4E-8,rs15052; rs73045269,FALSE,same_gene_region
+TGFB1,Liver enzyme levels (gamma-glutamyl transferase),2,3E-47,rs73045269,FALSE,same_gene_region
+TGFB1,Aspartate aminotransferase levels,1,2E-25,rs73045269,FALSE,same_gene_region
+TGFB1,Alanine aminotransferase levels,1,4E-9,rs73045269,FALSE,same_gene_region
+TGFB1,Osteoarthritis of the hip or knee (with total joint replacement),2,2E-16,rs75621460,FALSE,same_gene_region
+TGFB1,Type 2 diabetes,3,1E-8,rs11466334,FALSE,same_gene_region
+TGFB1,Angina pectoris,1,1E-11,rs2288873,FALSE,same_gene_region
+TGFB1,Aspartate aminotransferase levels (UKB data field 30650),1,7E-27,rs73045269,FALSE,same_gene_region
+TGFB1,IgA nephropathy,1,2E-16,rs56254331,FALSE,same_gene_region
+TGFB1,Unstable angina pectoris,1,3E-8,rs2288873,FALSE,same_gene_region
+TGFB1,Coronary artery disease or factor VII levels (pleiotropy),1,2E-13,rs2288874,FALSE,same_gene_region
+TGFB1,Coronary artery disease or factor VIII levels (pleiotropy),1,2E-13,rs2288874,FALSE,same_gene_region
+TGFB1,Coronary artery disease or von Willebrand factor levels (pleiotropy),1,2E-13,rs2288874,FALSE,same_gene_region
+TGFB1,Coronary artery disease or factor XI levels (pleiotropy),1,2E-13,rs2288874,FALSE,same_gene_region
+TGFB1,Coronary artery disease or fibrinogen levels (pleiotropy),1,2E-13,rs2288874,FALSE,same_gene_region
+TGFB1,Coronary artery disease or tissue plasminogen activator levels (pleiotropy),1,4E-10,rs15052,FALSE,same_gene_region
+TGFB1,Coronary artery disease or plasminogen activator inhibitor 1 levels (pleiotropy),1,4E-10,rs15052,FALSE,same_gene_region
+TGFB1,ESAM/TGFB1 protein level ratio,1,2E-437,rs73045269,FALSE,same_gene_region
+TGFB1,Forns index in high alcohol intake,1,1E-7,rs15052,FALSE,same_gene_region
+TGFB1,Aspartate aminotransferase platelet ratio index in high alcohol intake,1,7E-10,rs15052,FALSE,same_gene_region
+TGFB1,Fibrosis-4 index in high alcohol intake,1,7E-12,rs15052,FALSE,same_gene_region
+TGFB1,AXL/IL18BP protein level ratio,1,4E-134,rs8109627,FALSE,same_gene_region
+TGFB1,AXL/VCAM1 protein level ratio,1,1E-134,rs8109627,FALSE,same_gene_region
+TGFB1,Serum levels of protein TGFB1,2,5E-36,rs56254331; rs2241715,FALSE,same_gene_region
+TGFB1,DBH protein levels,1,3E-27,rs56254331,FALSE,same_gene_region
+TGFB1,LTBP3 protein levels,1,3E-79,rs73045269,FALSE,same_gene_region
+TGFB1,ITGBL1 protein levels,1,2E-15,rs73045269,FALSE,same_gene_region
+TGFB1,Gamma glutamyl transferase levels,1,7E-44,rs15052,FALSE,same_gene_region
+TGFB1,Bone mineral density mean,1,7E-222,rs35247140,FALSE,same_gene_region
+TGFB1,Osteoarthritis (with total knee replacement),1,7E-12,rs75621460,FALSE,same_gene_region
+TGFB1,Knee osteoarthritis,2,3E-9,rs75621460; rs146652543,FALSE,same_gene_region
+TGFB1,CEACAM21 protein levels,2,1E-111,rs8109627; rs117575156,FALSE,same_gene_region
+TGFB1,CEACAM5 protein levels,1,1E-12,rs76206979,FALSE,same_gene_region
+TGFB1,Coronary heart disease,2,3E-9,rs12980839; rs2241717,FALSE,same_gene_region
+TGFB1,Cardiovascular disease,1,1E-8,rs12980839,FALSE,same_gene_region
+TGFB1,Angina,1,7E-10,rs12980839,FALSE,same_gene_region
+TGFB1,Gamma glutamyltransferase levels (UKB data field 30730),1,5E-39,rs73045269,FALSE,same_gene_region
+TGFB1,Gamma glutamyl transpeptidase,1,1E-25,rs73045269,FALSE,same_gene_region
+TGFB1,ADAMTSL2 protein levels,1,9E-25,rs73045269,FALSE,same_gene_region
+TGFB1,TGFB1 protein levels,2,2E-265,rs12461895; rs73045269,FALSE,same_gene_region
+TGFB1,TNN protein levels,1,6E-13,rs73045269,FALSE,same_gene_region
+TGFB1,Height,1,1E-80,rs11466321,FALSE,same_gene_region
+TGFB1,Microtubule-associated protein tau levels,1,8E-72,rs1800472,FALSE,same_gene_region
+TGFB1,Cryptic phenotype that captures Alport syndrome severity,1,9E-9,rs73045269,FALSE,same_gene_region
+TGFB1,ADAMTS-like protein 2 levels,1,7E-15,rs73045269,FALSE,same_gene_region
+TGFB1,Latency-associated peptide transforming growth factor beta 1 levels,1,2E-43,rs1800472,FALSE,same_gene_region
+TGFB1,High density lipoprotein cholesterol levels,2,2E-14,rs56254331,FALSE,same_gene_region
+TGFB1,Osteoarthritis (hip),1,2E-12,rs75621460,FALSE,same_gene_region
+TGFB1,Osteoarthritis (with total hip replacement),1,9E-13,rs75621460,FALSE,same_gene_region
+TGFB1,Platelet count (UKB data field 30080),1,2E-13,rs56254331,FALSE,same_gene_region
+TGFB1,PSG1 protein levels,1,6E-14,rs11466345,FALSE,same_gene_region
+TGFB1,Idiopathic knee osteoarthritis,1,6E-12,rs75621460,TRUE,same_gene_region
+TGFB1,Otosclerosis,1,3E-8,rs8105161,FALSE,same_gene_region
+TGFB1,Diastolic blood pressure,1,5E-10,rs56254331,FALSE,same_gene_region
+TGFB1,Youth-onset type 2 diabetes,1,5E-8,rs11466334,FALSE,same_gene_region
+TGFB1,Takes medication for Diabetes/sugar?,1,1E-11,rs11466334,FALSE,same_gene_region
+TGFB1,Diabetes mellitus (PheCode 250),2,2E-14,rs11466334,FALSE,same_gene_region
+TGFB1,Type 2 diabetes (PheCode 250.2),2,7E-15,rs11466334,FALSE,same_gene_region
+TGFB1,Type 2 diabetes with ophthalmic manifestations (PheCode 250.23),2,1E-18,rs11466334,FALSE,same_gene_region
+TGFB1,Height (baseline),1,4E-9,rs76206979,FALSE,same_gene_region
+TGFB1,"Glucose (fasting status unknown, maximum, inv-norm transformed)",2,2E-22,rs11466334,FALSE,same_gene_region
+TGFB1,"Glucose (fasting status unknown, mean, inv-norm transformed)",2,1E-22,rs11466334,FALSE,same_gene_region
+TGFB1,Diabetic retinopathy (PheCode 250.7),2,3E-19,rs11466334,FALSE,same_gene_region
+TGFB1,"Coronary artery / coronary heart disease (including heart attack, angina)",1,3E-12,rs15052,FALSE,same_gene_region
+TGFB1,"heart rate (HR, mean, inv-normal transformed)",1,5E-14,rs56254331,FALSE,same_gene_region
+TGFB1,"platelet count (mean, inv-norm transformed)",1,2E-11,rs73045269,FALSE,same_gene_region
+TGFB1,"Hemoglobin A1c (HbA1c, mean, inv-norm transformed)",2,4E-22,rs11466334,FALSE,same_gene_region
+TGFB1,"Hemoglobin A1c (HbA1c, minimum, inv-norm transformed)",2,1E-20,rs11466334,FALSE,same_gene_region
+TGFB1,"Hemoglobin A1c (HbA1c, maximum, inv-norm transformed)",2,3E-21,rs11466334,FALSE,same_gene_region
+TGFB1,"high density lipoprotein cholesterol (HDLC, mean, inv-norm transformed)",1,2E-23,rs15052,FALSE,same_gene_region
+TGFB1,"high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)",1,5E-24,rs15052,FALSE,same_gene_region
+TGFB1,"high density lipoprotein cholesterol (HDLC, minimm, inv-norm transformed)",1,4E-17,rs15052,FALSE,same_gene_region
+TGFB1,"Alanine transaminase (ALT, minimum, inv-norm transformed)",1,2E-13,rs73045269,FALSE,same_gene_region
+TGFB1,"Aspartate aminotransferase (AST, minimum, inv-norm transformed)",2,2E-23,rs73045269; rs56254331,FALSE,same_gene_region
+TGFB1,"Aspartate aminotransferase (AST, mean, inv-norm transformed)",2,2E-19,rs15052,FALSE,same_gene_region
+TGFB1,"Other chronic ischemic heart disease, unspecified (PheCode 411.8)",2,3E-12,rs73045269,FALSE,same_gene_region
+TGFB1,Hematuria (PheCode 593),2,2E-13,rs56254331; rs73045269,FALSE,same_gene_region
+TGFB1,Microscopic hematuria (PheCode 593.2),2,1E-26,rs56254331,FALSE,same_gene_region
+TGFB1,Ischemic heart disease (PheCode 411),2,6E-21,rs15052,FALSE,same_gene_region
+TGFB1,Coronary atherosclerosis (PheCode 411.4),2,2E-22,rs73045269,FALSE,same_gene_region
+TGFB1,Cholesteryl Esters in Large HDL,1,2E-10,rs15052,FALSE,same_gene_region
+TGFB1,Total lipids in large HDL,1,5E-11,rs15052,FALSE,same_gene_region
+TGFB1,Concentration of large HDL particles,1,1E-10,rs15052,FALSE,same_gene_region
+TGFB1,Phospholipids in large HDL,1,1E-11,rs15052,FALSE,same_gene_region
+TGFB1,Average diameter for HDL particles,1,7E-11,rs15052,FALSE,same_gene_region

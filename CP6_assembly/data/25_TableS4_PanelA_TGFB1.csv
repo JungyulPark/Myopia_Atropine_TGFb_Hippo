@@ -1,0 +1,21 @@
+SNP,Trait,EA,NEA,EAF,Beta_SE,P_value,Source
+rs1963413,"UDP-GlcNAc:betaGal beta-1,3-N-acetylglucosaminyltransferase 8",A,G,0.633,0.3367 (0.0249),1.00e-41,prot-a-215
+rs1963413,Height,A,G,0.625,-0.0190 (0.0016),7.40e-34,ebi-a-GCST90029008
+rs1963413,"N-acetyllactosaminide beta-1,3-N-acetylglucosaminyltransferase 2",A,G,0.633,-0.2870 (0.0251),2.29e-30,prot-a-213
+rs1963413,Standing height,A,G,0.624,-0.0125 (0.0014),2.80e-20,ukb-b-10787
+rs1963413,Height,A,G,0.628,-0.0139 (0.0017),4.04e-16,ebi-a-GCST90018959
+rs1963413,Standing height,A,G,0.628,-0.0141 (0.0018),2.15e-15,ukb-a-389
+rs1963413,Balding type 1,A,G,0.625,-0.0107 (0.0014),2.40e-14,ebi-a-GCST90029005
+rs1963413,Coronary artery disease,A,G,0.483,-0.0713 (0.0095),5.03e-14,bbj-a-159
+rs1963413,Pulse Pressure (PP),A,G,0.624,-0.1965 (0.0264),9.50e-14,ieu-b-5140
+rs1963413,Balding type 4,A,G,0.625,0.0089 (0.0012),2.60e-13,ebi-a-GCST90029006
+rs1963413,Hair/balding pattern: Pattern 1,A,G,0.628,-0.0118 (0.0017),1.39e-12,ukb-d-2395_1
+rs1963413,Comparative height size at age 10,A,G,0.628,-0.0111 (0.0017),9.58e-11,ukb-a-35
+rs1963413,Coronary artery disease,A,G,0.605,-0.0362 (0.0058),2.98e-10,ebi-a-GCST005194
+rs1963413,Hair/balding pattern: Pattern 4,A,G,0.628,0.0090 (0.0014),3.25e-10,ukb-a-303
+rs1963413,Sitting height,A,G,0.624,-0.0096 (0.0016),5.20e-10,ukb-b-16881
+rs1963413,Pulse pressure,A,G,0.628,-0.0137 (0.0022),5.73e-10,ebi-a-GCST90018970
+rs1963413,Reticulocyte fraction of red cells,A,G,0.625,0.0129 (0.0022),6.00e-09,ebi-a-GCST90002406
+rs1963413,High light scatter reticulocyte percentage of red cells,A,G,0.625,0.0128 (0.0022),6.50e-09,ebi-a-GCST90002386
+rs1963413,High light scatter reticulocyte count,A,G,0.625,0.0110 (0.0020),2.10e-08,ebi-a-GCST90028993
+rs1963413,Sitting height,A,G,0.628,-0.0106 (0.0019),4.87e-08,ukb-a-195

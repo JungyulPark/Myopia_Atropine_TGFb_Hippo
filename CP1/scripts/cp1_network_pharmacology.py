@@ -765,6 +765,11 @@ if ext_data:
 
 print(f"  Extended network: {G_ext.number_of_nodes()} nodes, {G_ext.number_of_edges()} edges")
 
+import pickle, os
+os.makedirs(r"C:\Projectbulid\Myopia\CP1\data", exist_ok=True)
+with open(r"C:\Projectbulid\Myopia\CP1\data\G_ext.pkl", "wb") as f:
+    pickle.dump(G_ext, f)
+
 # --- 5B: Convergence Analysis ---
 print(f"\n[5B] Convergence Analysis: Receptors → Hippo-YAP via extended network")
 

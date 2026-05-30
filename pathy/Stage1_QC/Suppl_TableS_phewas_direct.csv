@@ -1,0 +1,6 @@
+gene,rsid_query,match_type,hit_snp,trait,pvalue,pmid,mapped_gene,is_eye_trait
+RDH5,rs56108400,direct,rs56108400,Myopia,8E-27,35841873,ORMDL2,TRUE
+CD55,rs891376,direct,,,,,,
+CTNNB1,rs1722846,direct,rs1722846,Self-reported math ability,5E-9,30038396,MRPS31P1 - CTNNB1,FALSE
+FBN1,rs924816,direct,,,,,,
+TGFB1,rs1963413,direct,rs1963413,Colorectal cancer or advanced adenoma,1E-6,30510241,TMEM91,FALSE

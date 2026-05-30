@@ -1,0 +1,8 @@
+label,http,body_len,has_data,n_rows,top_keys
+singleTissueEqtl + V10,200,98,FALSE,0,"data,paging_info"
+significantSingleTissueEqtl + V10,404,22,FALSE,0,detail
+significantSingleTissueEqtls (plural) + V10,404,22,FALSE,0,detail
+fineMapping (independent eQTL) + V10,200,98,FALSE,0,"data,paging_info"
+ldExpression (LD-pruned eQTL) + V10,404,22,FALSE,0,detail
+expressionGene + V10,200,9816,TRUE,54,"data,paging_info"
+eqtlGenes (eGene list) + V10,404,22,FALSE,0,detail

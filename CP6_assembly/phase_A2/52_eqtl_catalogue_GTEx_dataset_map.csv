@@ -1,0 +1,50 @@
+dataset_id,study_id,study_label,tissue_label,tissue_id,sample_group,sample_size,condition_label,quant_method,used_in_phaseA2
+QTD000116,QTS000015,GTEx,adipose,UBERON_0001013,adipose_subcutaneous,581,naive,ge,FALSE
+QTD000121,QTS000015,GTEx,adipose (visceral),UBERON_0010414,adipose_visceral,469,naive,ge,FALSE
+QTD000126,QTS000015,GTEx,adrenal gland,UBERON_0002369,adrenal_gland,233,naive,ge,FALSE
+QTD000131,QTS000015,GTEx,artery (aorta),UBERON_0001496,artery_aorta,387,naive,ge,FALSE
+QTD000136,QTS000015,GTEx,artery (coronary),UBERON_0001621,artery_coronary,213,naive,ge,FALSE
+QTD000141,QTS000015,GTEx,artery (tibial),UBERON_0007610,artery_tibial,584,naive,ge,FALSE
+QTD000146,QTS000015,GTEx,brain (amygdala),UBERON_0001876,brain_amygdala,129,naive,ge,FALSE
+QTD000151,QTS000015,GTEx,brain (anterior cingulate cortex),UBERON_0009835,brain_anterior_cingulate_cortex,147,naive,ge,FALSE
+QTD000156,QTS000015,GTEx,brain (caudate),UBERON_0001873,brain_caudate,194,naive,ge,FALSE
+QTD000161,QTS000015,GTEx,brain (cerebellum),UBERON_0002037,brain_cerebellar_hemisphere,175,naive,ge,FALSE
+QTD000166,QTS000015,GTEx,brain (cerebellum),UBERON_0002037,brain_cerebellum,209,naive,ge,FALSE
+QTD000171,QTS000015,GTEx,brain (cortex),UBERON_0001870,brain_cortex,205,naive,ge,FALSE
+QTD000176,QTS000015,GTEx,brain (DLPFC),UBERON_0009834,brain_frontal_cortex,175,naive,ge,FALSE
+QTD000181,QTS000015,GTEx,brain (hippocampus),UBERON_0001954,brain_hippocampus,165,naive,ge,FALSE
+QTD000186,QTS000015,GTEx,brain (hypothalamus),UBERON_0001898,brain_hypothalamus,170,naive,ge,FALSE
+QTD000191,QTS000015,GTEx,brain (nucleus accumbens),UBERON_0001882,brain_nucleus_accumbens,202,naive,ge,FALSE
+QTD000196,QTS000015,GTEx,brain (putamen),UBERON_0001874,brain_putamen,170,naive,ge,FALSE
+QTD000201,QTS000015,GTEx,brain (spinal cord),UBERON_0006469,brain_spinal_cord,126,naive,ge,FALSE
+QTD000206,QTS000015,GTEx,brain (substantia nigra),UBERON_0002038,brain_substantia_nigra,114,naive,ge,FALSE
+QTD000211,QTS000015,GTEx,breast,UBERON_0008367,breast,394,naive,ge,FALSE
+QTD000216,QTS000015,GTEx,fibroblast,CL_0000057,fibroblast,483,naive,ge,FALSE
+QTD000221,QTS000015,GTEx,LCL,EFO_0005292,LCL,147,naive,ge,FALSE
+QTD000226,QTS000015,GTEx,sigmoid colon,UBERON_0001159,colon_sigmoid,318,naive,ge,FALSE
+QTD000231,QTS000015,GTEx,transverse colon,UBERON_0001157,colon_transverse,368,naive,ge,FALSE
+QTD000236,QTS000015,GTEx,esophagus (gej),UBERON_0004550,esophagus_gej,330,naive,ge,FALSE
+QTD000241,QTS000015,GTEx,esophagus (mucosa),UBERON_0006920,esophagus_mucosa,493,naive,ge,FALSE
+QTD000246,QTS000015,GTEx,esophagus (muscularis),UBERON_0004648,esophagus_muscularis,461,naive,ge,FALSE
+QTD000251,QTS000015,GTEx,heart (atrial appendage),UBERON_0006631,heart_atrial_appendage,372,naive,ge,FALSE
+QTD000256,QTS000015,GTEx,heart (left ventricle),UBERON_0006566,heart_left_ventricle,382,naive,ge,FALSE
+QTD000261,QTS000015,GTEx,kidney (cortex),UBERON_0001225,kidney_cortex,73,naive,ge,FALSE
+QTD000266,QTS000015,GTEx,liver,UBERON_0001114,liver,208,naive,ge,FALSE
+QTD000271,QTS000015,GTEx,lung,UBERON_0008952,lung,510,naive,ge,FALSE
+QTD000276,QTS000015,GTEx,minor salivary gland,UBERON_0006330,minor_salivary_gland,144,naive,ge,FALSE
+QTD000281,QTS000015,GTEx,muscle,UBERON_0001134,muscle,702,naive,ge,FALSE
+QTD000286,QTS000015,GTEx,tibial nerve,UBERON_0001323,nerve_tibial,532,naive,ge,FALSE
+QTD000291,QTS000015,GTEx,ovary,UBERON_0000992,ovary,167,naive,ge,FALSE
+QTD000296,QTS000015,GTEx,pancreas,UBERON_0001150,pancreas,305,naive,ge,FALSE
+QTD000301,QTS000015,GTEx,pituitary,UBERON_0000007,pituitary,237,naive,ge,FALSE
+QTD000306,QTS000015,GTEx,prostate,UBERON_0002367,prostate,218,naive,ge,FALSE
+QTD000311,QTS000015,GTEx,skin (suprapubic),UBERON_0036149,skin_not_sun_exposed,517,naive,ge,FALSE
+QTD000316,QTS000015,GTEx,skin,UBERON_0002097,skin_sun_exposed,602,naive,ge,FALSE
+QTD000321,QTS000015,GTEx,small intestine,UBERON_0001211,small_intestine,174,naive,ge,FALSE
+QTD000326,QTS000015,GTEx,spleen,UBERON_0002106,spleen,227,naive,ge,FALSE
+QTD000331,QTS000015,GTEx,stomach,UBERON_0000945,stomach,324,naive,ge,FALSE
+QTD000336,QTS000015,GTEx,testis,UBERON_0000473,testis,322,naive,ge,FALSE
+QTD000341,QTS000015,GTEx,thyroid,UBERON_0002046,thyroid,574,naive,ge,FALSE
+QTD000346,QTS000015,GTEx,uterus,UBERON_0000995,uterus,129,naive,ge,FALSE
+QTD000351,QTS000015,GTEx,vagina,UBERON_0000996,vagina,141,naive,ge,FALSE
+QTD000356,QTS000015,GTEx,blood,UBERON_0000178,blood,670,naive,ge,FALSE

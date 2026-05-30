@@ -1,0 +1,18 @@
+Receptor Class,Target Gene,Source Databases,Detection Count
+Adrenergic,ADRA2A,DrugBank,1
+Adrenergic,ADRA2B,DrugBank,1
+Adrenergic,ADRA2C,DrugBank,1
+Dopamine,DRD1,SwissTarget,1
+Dopamine,DRD2,SwissTarget,1
+Muscarinic,CHRM1,"CTD,DrugBank",2
+Muscarinic,CHRM2,"CTD,DrugBank",2
+Muscarinic,CHRM2A,CTD,1
+Muscarinic,CHRM3,"CTD,DrugBank",2
+Muscarinic,CHRM4,"CTD,DrugBank",2
+Muscarinic,CHRM5,"CTD,DrugBank",2
+Nicotinic,CHRNA2,SwissTarget,1
+Nicotinic,CHRNA3,SwissTarget,1
+Nicotinic,CHRNA4,"CTD,SwissTarget",2
+Nicotinic,CHRNA7,SwissTarget,1
+Nicotinic,CHRNB2,"CTD,SwissTarget",2
+Nicotinic,CHRNB4,SwissTarget,1

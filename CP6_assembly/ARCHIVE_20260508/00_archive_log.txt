@@ -1,0 +1,17 @@
+M-LIGHT Path Y-lite Archive Lock
+Date: 2026-05-08 13:33:05.965569
+Archive root: C:/Projectbulid/Myopia/CP6_assembly/ARCHIVE_20260508
+
+Total files archived: 142
+
+After this archive lock:
+  - The ARCHIVE_<date> folder is the SINGLE SOURCE OF TRUTH for
+    all Phase A, A2, B, and Phase 4 results.
+  - Path Y-lite work proceeds in fresh PathY/ subfolders without
+    touching the archived originals.
+  - All future scripts read from this archive and write to PathY/.
+
+Recovery:
+  - Every file has SHA-256 hash recorded in 00_MANIFEST.csv.
+  - Original source paths preserved for auditing.
+

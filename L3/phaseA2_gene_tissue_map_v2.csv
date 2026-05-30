@@ -1,0 +1,38 @@
+group,group_name,gene,primary_tissue,primary_rationale,secondary_tissue,secondary_rationale,pqtl_source
+A,Hippo core,LATS1,Cells_Cultured_fibroblasts,scleral fibroblast proxy; Hippo expressed in fibroblasts,Brain_Cortex,TEAD-LATS axis in CNS,decode_pQTL
+A,Hippo core,LATS2,Cells_Cultured_fibroblasts,scleral fibroblast proxy,Brain_Cortex,Hippo signaling in CNS,decode_pQTL
+A,Hippo core,YAP1,Cells_Cultured_fibroblasts,YAP nuclear transcription in fibroblasts,Skin_Sun_Exposed,fibroblast-rich skin tissue,decode_pQTL
+A,Hippo core,WWTR1,Cells_Cultured_fibroblasts,TAZ paralog of YAP1; ECM mechanosensing,Skin_Sun_Exposed,fibroblast biology,decode_pQTL
+A,Hippo core,TEAD1,Cells_Cultured_fibroblasts,TEAD-YAP transcription in mesenchymal cells,Brain_Cortex,TEAD1 brain expression,decode_pQTL
+A,Hippo core,TEAD2,Brain_Cerebellum,TEAD2 enriched in cerebellum,Cells_Cultured_fibroblasts,fibroblast secondary,decode_pQTL
+A,Hippo core,TEAD3,Brain_Cortex,TEAD3 brain expression site,Cells_Cultured_fibroblasts,fibroblast secondary,decode_pQTL
+A,Hippo core,TEAD4,Cells_Cultured_fibroblasts,TEAD4 mesenchymal expression,Skin_Sun_Exposed,fibroblast secondary,decode_pQTL
+B,Hippo upstream,STK4,Cells_Cultured_fibroblasts,MST1 kinase activator of LATS,Whole_Blood,immune-cell expression,decode_pQTL
+B,Hippo upstream,STK3,Cells_Cultured_fibroblasts,MST2 kinase activator of LATS,Whole_Blood,immune-cell expression,decode_pQTL
+B,Hippo upstream,SAV1,Cells_Cultured_fibroblasts,Hippo scaffold,Whole_Blood,broad expression,decode_pQTL
+B,Hippo upstream,MOB1A,Cells_Cultured_fibroblasts,LATS partner,Whole_Blood,broad expression,decode_pQTL
+B,Hippo upstream,NF2,Cells_Cultured_fibroblasts,Merlin upstream tumor suppressor,Skin_Sun_Exposed,fibroblast biology,decode_pQTL
+C,TGFb pathway,TGFB2,Cells_Cultured_fibroblasts,TGFb paralog in scleral fibroblasts,Adipose_Subcutaneous,TGFb family in adipose,decode_pQTL
+C,TGFb pathway,TGFB3,Cells_Cultured_fibroblasts,TGFb paralog,Skin_Sun_Exposed,fibroblast biology,decode_pQTL
+C,TGFb pathway,TGFBR1,Cells_Cultured_fibroblasts,Type I TGFb receptor,Whole_Blood,broad expression,decode_pQTL
+C,TGFb pathway,TGFBR2,Cells_Cultured_fibroblasts,Type II TGFb receptor,Whole_Blood,broad expression,decode_pQTL
+C,TGFb pathway,SMAD2,Cells_Cultured_fibroblasts,canonical TGFb downstream,Brain_Cortex,SMAD2 in CNS,decode_pQTL
+C,TGFb pathway,SMAD3,Cells_Cultured_fibroblasts,canonical TGFb downstream,Brain_Cortex,SMAD3 in CNS,decode_pQTL
+C,TGFb pathway,SMAD4,Cells_Cultured_fibroblasts,common SMAD effector,Whole_Blood,broad expression,decode_pQTL
+D,Wnt pathway,WNT3,Cells_Cultured_fibroblasts,Wnt3 in mesenchymal tissue,Brain_Cortex,WNT3 CNS expression,decode_pQTL
+D,Wnt pathway,WNT5A,Cells_Cultured_fibroblasts,non-canonical Wnt5a; Liu 2019 myopia,Skin_Sun_Exposed,fibroblast,decode_pQTL
+D,Wnt pathway,WNT7A,Cells_Cultured_fibroblasts,Wnt7a in mesenchymal,Skin_Sun_Exposed,fibroblast,decode_pQTL
+D,Wnt pathway,LRP5,Cells_Cultured_fibroblasts,Wnt co-receptor; OMIM myopia gene,Adipose_Subcutaneous,bone-eye axis proxy,decode_pQTL
+D,Wnt pathway,LRP6,Cells_Cultured_fibroblasts,Wnt co-receptor,Whole_Blood,broad expression,decode_pQTL
+D,Wnt pathway,AXIN2,Cells_Cultured_fibroblasts,Wnt regulator,Whole_Blood,broad expression,decode_pQTL
+E,Dopamine,TH,Brain_Substantia_nigra,dopamine synthesis rate-limiting in nigra,Brain_Caudate,dopamine basal ganglia,decode_pQTL
+E,Dopamine,DDC,Brain_Substantia_nigra,DOPA decarboxylase in dopaminergic neurons,Brain_Caudate,basal ganglia,decode_pQTL
+E,Dopamine,DRD1,Brain_Putamen,D1 receptor in striatum,Brain_Caudate,striatum secondary,decode_pQTL
+E,Dopamine,DRD2,Brain_Putamen,D2 receptor in striatum,Brain_Caudate,striatum secondary,decode_pQTL
+E,Dopamine,DRD4,Brain_Frontal_Cortex,D4 receptor in frontal cortex,Brain_Cortex,cortex secondary,decode_pQTL
+E,Dopamine,SLC6A3,Brain_Substantia_nigra,dopamine transporter in dopaminergic neurons,Brain_Putamen,striatum secondary,decode_pQTL
+E,Dopamine,COMT,Brain_Cortex,COMT in CNS (re-test after blood NULL),Brain_Frontal_Cortex,cortical secondary,decode_pQTL
+F,Muscarinic,CHRM1,Brain_Cortex,M1 muscarinic enriched in cortex; atropine direct target,Cells_Cultured_fibroblasts,smooth muscle proxy,decode_pQTL
+F,Muscarinic,CHRM2,Heart_Left_Ventricle,M2 muscarinic enriched in cardiac tissue; atropine target,Brain_Cortex,CNS secondary,decode_pQTL
+F,Muscarinic,CHRM4,Brain_Putamen,M4 muscarinic in striatum; dopamine modulator,Brain_Cortex,cortical secondary,decode_pQTL
+F,Muscarinic,CHRM5,Brain_Substantia_nigra,M5 in dopaminergic neurons; dopamine release modulator,Brain_Cortex,cortical secondary,decode_pQTL

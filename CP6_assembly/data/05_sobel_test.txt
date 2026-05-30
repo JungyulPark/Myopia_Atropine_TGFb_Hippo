@@ -1,0 +1,6 @@
+=== SOBEL TEST RESULTS ===
+Indirect beta:     -0.001688
+SE (delta method): 0.000515
+Z statistic:       -3.2786
+Sobel P:           1.0434e-03
+Bootstrap P:       0.0000e+00

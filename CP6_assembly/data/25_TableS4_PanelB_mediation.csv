@@ -1,0 +1,6 @@
+Finding,Result_or_action
+TGFB1 rs1963413 - Height pleiotropy,Significant association with height (P = 7.4e-34) and standing height (P = 2.8e-20). Other minor-effect traits identified.
+MVMR sensitivity (height as covariate),"Performed (delta method, 95% CI via msm package)"
+Direct effect (height-adjusted),"beta = -0.0254 (95% CI -0.0458, -0.0050), P = 0.015"
+Indirect effect (via height),"beta = -0.0017 (95% CI -0.0027, -0.0007), P = 0.001"
+Mediation conclusion,TGFB1 -> myopia effect is 93.8% independent of height; height pleiotropy adequately addressed.

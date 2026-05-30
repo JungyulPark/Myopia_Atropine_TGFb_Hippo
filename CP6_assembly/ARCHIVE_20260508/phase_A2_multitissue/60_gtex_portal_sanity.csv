@@ -1,0 +1,4 @@
+gene,ensg,tissue,n_eqtls,min_p,best_snp,passes_5em6
+LATS2,ENSG00000150457,Cells_Cultured_fibroblasts,0,,,FALSE
+YAP1,ENSG00000137693,Cells_Cultured_fibroblasts,0,,,FALSE
+DRD2,ENSG00000149295,Brain_Putamen_basal_ganglia,0,,,FALSE

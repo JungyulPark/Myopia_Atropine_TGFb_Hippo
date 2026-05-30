@@ -1,0 +1,115 @@
+Section,Field,Value,Source
+Layer 1,n_atropine_targets,128,CP-1 cp1_network_pharmacology.py
+Layer 1,n_myopia_genes,195,CTD/curated
+Layer 1,n_intersection,47,CP-1
+Layer 1,n_intersection_connected,44,STRING >=0.7
+Layer 1,C1_perm_P_paths,0.010,27_perm.py
+Layer 1,A3-1_degree_matched_K,36.33,A3-1 result
+Layer 1,A3-1_null_mean_SD,60.26 / 3.64,A3-1
+Layer 1,A3-0_KEGG_pathways_screened,370,28_pathway.py
+Layer 1,A3-0_Hippo_rank,30/370,A3-0
+Layer 1,A3-0_all_top30_P_dm,1.0000,A3-0
+Layer 2,TGFB1_beta_UKB,-0.027,Phase A2
+Layer 2,TGFB1_P_UKB,0.003,Phase A2
+Layer 2,TGFB1_F_stat,27.2,Phase A2
+Layer 2,TGFB1_CREAM_R_P,4.0e-4,Phase A2
+Layer 2,TGFB1_CREAM_L_P,2.3e-4,Phase A2
+Layer 2,TGFB1_coloc_PP.H4,0.018,A3-Q1d
+Layer 2,TGFB1_coloc_PP.H1,0.944,A3-Q1d
+Layer 2,TGFB1_MVMR_height_direct,93.8%,C2 MVMR
+Layer 2,TGFB1_MVMR_height_indirect,6.2%,C2 MVMR
+Layer 2,A3Q1_total_candidates,3159,A3-Q1 v3
+Layer 2,A3Q1_instrument_OK,1709,A3-Q1 v3
+Layer 2,Tier1_n_tested,117,A3-Q1 v3
+Layer 2,Tier1_Bonferroni_alpha,4.27e-4,A3-Q1 v3
+Layer 2,Tier1_Bonferroni_passing,4,A3-Q1 v3
+Layer 2,Tier2_n_tested,1584,A3-Q1 v3
+Layer 2,Tier2_Bonferroni_alpha,3.16e-5,A3-Q1 v3
+Layer 2,Tier2_Bonferroni_passing,21,A3-Q1 v3
+Layer 2,Tier2_LD_pruned_independent,11,A3-Q1b
+Layer 2,CD55_beta_UKB,-0.0028,A3-Q1 v3
+Layer 2,CD55_F_stat,1988,A3-Q1 v3
+Layer 2,CD55_coloc_PP.H4,0.801,A3-Q1d
+Layer 2,RDH5_beta_UKB,+0.0089,A3-Q1 v3
+Layer 2,RDH5_F_stat,814,A3-Q1 v3
+Layer 2,RDH5_coloc_PP.H4,0.991,A3-Q1d
+Layer 2,CTNNB1_beta_UKB,-0.0055,A3-Q1 v3
+Layer 2,CTNNB1_F_stat,454,A3-Q1 v3
+Layer 2,CTNNB1_coloc_PP.H3,0.767,A3-Q1d
+Layer 2,FBN1_beta_UKB,+0.0075,A3-Q1 v3
+Layer 2,FBN1_F_stat,543,A3-Q1 v3
+Layer 2,FBN1_coloc_PP.H1,0.702,A3-Q1d
+Layer 3,Atropine_5BRK,-7.6 kcal/mol,docking
+Layer 3,Atropine_CHRM1_5CXV,-9.0 kcal/mol,docking
+Layer 3,Tropane_vs_nontropane_P,0.004,docking
+Layer 3,Tropane_vs_nontropane_d,-2.72,docking
+Layer 2,LATS2_F_stat,338.1,Phase A2 (corrected ENSG)
+Layer 2,LATS2_beta_UKB,-0.00117,Phase A2
+Layer 2,LATS2_P_UKB,0.528,Phase A2 (NULL after Bonferroni)
+Layer 2,HIF1A_P_IVW,0.154,Phase A2 (null)
+Layer 2,HIF1A_P_WM,0.068,Phase A2 (null)
+Layer 2,COMT_beta_UKB,-0.002,Phase A2
+Layer 2,COMT_P_UKB,0.191,Phase A2 (null)
+Layer 2,ADRA2A_P_UKB,0.796,Phase A2 (null)
+Layer 2,CHRM3_beta_UKB,-0.009,Phase A2
+Layer 2,CHRM3_P_UKB,0.403,Phase A2 (null)
+Layer 2,LOX_P_UKB,0.743,Phase A2 (null)
+Layer 2,VEGFA_P_UKB,0.805,Phase A2 (null)
+Layer 2,Original_8panel_Bonferroni_alpha,6.25e-3,Phase A2 (0.05/8)
+Layer 2,Original_8panel_passing,1,Phase A2 (TGFB1 only)
+Layer 2,TGFB1_reverseMR_P,0.901,Phase A2
+Layer 2,CD55_reverseMR_P,0.9815,A3-Q1 v3
+Layer 2,CTNNB1_reverseMR_P,0.4957,A3-Q1 v3
+Layer 2,RDH5_reverseMR_P,0.3994,A3-Q1 v3
+Layer 2,FBN1_reverseMR_P,0.5753,A3-Q1 v3
+Layer 2,CD55_Steiger_P,1.22e-225,A3-Q1 v3
+Layer 2,CTNNB1_Steiger_P,2.27e-213,A3-Q1 v3
+Layer 2,RDH5_Steiger_P,6.38e-176,A3-Q1 v3
+Layer 2,FBN1_Steiger_P,3.02e-104,A3-Q1 v3
+Layer 2,CD55_coloc_lead_SNP,rs891376,A3-Q1d
+Layer 2,RDH5_coloc_lead_SNP,rs56108400,A3-Q1d
+Layer 2,CTNNB1_coloc_lead_SNP,rs1722846,A3-Q1d
+Layer 2,FBN1_coloc_lead_SNP,rs924816,A3-Q1d
+Layer 2,TGFB1_coloc_lead_SNP,rs1963413,A3-Q1d
+Layer 2,CD55_coloc_nsnps,2061,A3-Q1d
+Layer 2,RDH5_coloc_nsnps,1728,A3-Q1d
+Layer 2,CTNNB1_coloc_nsnps,2253,A3-Q1d
+Layer 2,FBN1_coloc_nsnps,1513,A3-Q1d
+Layer 2,TGFB1_coloc_nsnps,2696,A3-Q1d
+Layer 2,CD55_CREAM_R_P,1.51e-7,A3-Q1 v3
+Layer 2,CD55_CREAM_L_P,5.15e-10,A3-Q1 v3
+Layer 2,CD55_CREAM_R_beta,+0.0418,A3-Q1 v3
+Layer 2,CD55_CREAM_L_beta,+0.0412,A3-Q1 v3
+Layer 2,RDH5_CREAM_R_P,1.45e-15,A3-Q1 v3
+Layer 2,RDH5_CREAM_L_P,1.52e-12,A3-Q1 v3
+Layer 2,RDH5_CREAM_R_beta,-0.1454,A3-Q1 v3
+Layer 2,RDH5_CREAM_L_beta,-0.1440,A3-Q1 v3
+Layer 2,CTNNB1_CREAM_R_P,2.49e-8,A3-Q1 v3
+Layer 2,CTNNB1_CREAM_L_P,1.14e-8,A3-Q1 v3
+Layer 2,CTNNB1_CREAM_R_beta,+0.0588,A3-Q1 v3
+Layer 2,CTNNB1_CREAM_L_beta,+0.0604,A3-Q1 v3
+Layer 2,FBN1_CREAM_R_P,3.92e-5,A3-Q1 v3
+Layer 2,FBN1_CREAM_L_P,4.19e-6,A3-Q1 v3
+Layer 2,FBN1_CREAM_R_beta,-0.0669,A3-Q1 v3
+Layer 2,FBN1_CREAM_L_beta,-0.0750,A3-Q1 v3
+Layer 1,Receptor_classes,4 (musc/nic/adr/dop),CP-1
+Layer 1,Receptors_in_Gext_total,14,CP-1
+Layer 1,Hippo_apriori_targets,8 (LATS1/2 YAP1 WWTR1 TEAD1-4),CP-1
+Layer 1,Reachable_pairs_total,112,CP-1 (14 x 8)
+Layer 1,DRD1-FOS-TP53-LATS1_distance,3,CP-1
+Layer 1,KEGG_Hippo_main_enrichment,not_enriched,CP-1
+Layer 1,KEGG_Hippo_extension_FDR,0.013,CP-1
+Layer 1,Receptor_convergence_Muscarinic,40,CP-1
+Layer 1,Receptor_convergence_Nicotinic,32,CP-1
+Layer 1,Receptor_convergence_Adrenergic,24,CP-1
+Layer 1,Receptor_convergence_Dopaminergic,16,CP-1
+Layer 1,Permutation_P_combined,0.048,27_perm.py
+Layer 3,Atropine_3KFD,-7.5 kcal/mol,docking
+Layer 3,Atropine_3KYS,-7.9 kcal/mol,docking
+Layer 3,YAP_TEAD_target,-7.9 kcal/mol,docking
+Layer 3,TGFb_receptor_target,-7.5 kcal/mol,docking
+Layer 3,LATS2_target,-7.2 kcal/mol,docking
+Layer 3,CHRM1_positive_control,-8.8/-9.0 kcal/mol,docking
+Layer 3,Atropine_5BRK_identity,MOB1-LATS1_PPI_Ni2015,docking
+Layer 2,TGFB1_CREAM_R_beta,+0.252,Phase A2
+Layer 2,TGFB1_CREAM_L_beta,+0.264,Phase A2

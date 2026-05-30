@@ -1,0 +1,6 @@
+Effect,Estimate,SE,CI_low,CI_high,P_value
+Total effect (beta_total),-0.0271,0.0105,-0.0477,-0.0064,0.0102
+"Direct effect (beta_direct, height-adjusted)",-0.0254,0.0104,-0.0458,-0.005,0.0145
+Indirect effect via height (beta_indirect),-0.0017,5e-4,-0.0027,-7e-4,0.000953
+Direct effect proportion,93.8119,2.5472,88.8194,98.8043,<2e-16
+Indirect effect proportion (mediated),6.1881,2.5472,1.1957,11.1806,0.0151

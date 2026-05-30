@@ -1,0 +1,13 @@
+gene,rsid,ocular_trait,trait_id,p
+BICC1,rs10740734,Glaucoma (multi-trait analysis),ebi-a-GCST009722,4.40048e-12
+BICC1,rs10740734,Glaucoma,ebi-a-GCST90018852,1.48799e-10
+MYBPC3,rs11039200,Glaucoma (multi-trait analysis),ebi-a-GCST009722,7.53807e-09
+PSMC3,rs4752829,Glaucoma (multi-trait analysis),ebi-a-GCST009722,7.79651e-12
+PSMC3,rs4752829,Glaucoma,ebi-a-GCST90018852,7.16638e-12
+PSMC3,rs4752829,Corneal resistance factor,ebi-a-GCST90100568,3.69999e-17
+PSMC3,rs4752829,"Intra-ocular pressure, Goldmann-correlated (left)",ukb-b-12440,3.90032e-19
+PSMC3,rs4752829,"Intra-ocular pressure, Goldmann-correlated (right)",ukb-b-14146,8.30042e-21
+PSMC3,rs4752829,Corneal resistance factor (right),ukb-b-15178,8.9002e-19
+PSMC3,rs4752829,"Intra-ocular pressure, corneal-compensated (left)",ukb-b-19071,1.7e-08
+PSMC3,rs4752829,"Intra-ocular pressure, corneal-compensated (right)",ukb-b-19277,1.40001e-08
+PSMC3,rs4752829,Corneal resistance factor (left),ukb-b-4717,7.8001e-15

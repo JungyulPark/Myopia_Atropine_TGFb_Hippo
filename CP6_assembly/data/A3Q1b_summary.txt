@@ -1,0 +1,74 @@
+M-LIGHT Phase A3-Q1b summary
+============================================================
+LD/locus pruning + ocular pleiotropy screen for the 25 validated MR hits from A3-Q1 v3.
+
+Total validated hits (Tier 1 + Tier 2 strong) : 25
+LD-pruning window                              : +-500 kb
+Independent anchors after LD pruning           : 15
+Ocular pleiotropy threshold                    : p<5e-08
+
+=== LD CLUSTER BREAKDOWN ===
+  L01  chr 11  n= 1  lead=API5  (singleton)
+  L02  chr 10  n= 1  lead=BICC1  (singleton)
+  L03  chr 1,5  n= 1  lead=CD55  (singleton)
+  L04  chr 22  n= 1  lead=CENPM  (singleton)
+  L05  chr 3  n= 1  lead=CTNNB1  (singleton)
+  L06  chr 15  n= 1  lead=FBN1  (singleton)
+  L07  chr 11,3,6  n= 1  lead=H2BC4  (singleton)
+  L08  chr 17  n= 1  lead=IKZF3  (singleton)
+  L09  chr 11,20  n= 2  lead=MYBPC3
+     members: MYBPC3, PSMC3
+  L10  chr 9  n= 1  lead=RABEPK  (singleton)
+  L11  chr 20  n= 3  lead=CEP250
+     members: CEP250, ERGIC3, RBM39
+  L12  chr 12  n= 1  lead=RDH5  (singleton)
+  L13  chr 11  n= 2  lead=TMEM258
+     members: SREBF2, TMEM258
+  L14  chr 17  n= 2  lead=SPACA3
+     members: SPACA3, TMEM98
+  L15  chr 19,7  n= 5  lead=GATAD2A
+     members: GATAD2A, NDUFA13, SUGP1, TSSK6, YJEFN3
+
+=== FINAL INDEPENDENT ANCHORS ===
+  CENPM       P_UKB=2.382405e-07  beta=-0.01614984  cluster=L04  (Tier2-sensitivity, single-instrument)
+  SPACA3      P_UKB=2.704888e-07  beta=0.01305663  cluster=L14  (Tier2-sensitivity, single-instrument)
+  H2BC4       P_UKB=6.253487e-07  beta=0.01270067  cluster=L07  (Tier2-sensitivity)
+  CEP250      P_UKB=1.168739e-06  beta=-0.01250149  cluster=L11  (Tier2-sensitivity, single-instrument)
+  RDH5        P_UKB=1.19619463640431e-06  beta=0.00888044621697919  cluster=L12  (Tier1-primary)
+  GATAD2A     P_UKB=2.56368e-06  beta=0.004031429  cluster=L15  (Tier2-sensitivity)
+  IKZF3       P_UKB=3.047549e-06  beta=-0.004781214  cluster=L08  (Tier2-sensitivity)
+  BICC1       P_UKB=1.043777e-05  beta=-0.01049759  cluster=L02  (Tier2-sensitivity, PLEIOTROPY-FLAG)
+  MYBPC3      P_UKB=1.051439e-05  beta=0.003295867  cluster=L09  (Tier2-sensitivity, PLEIOTROPY-FLAG)
+  TMEM258     P_UKB=1.758533e-05  beta=0.00601662  cluster=L13  (Tier2-sensitivity, single-instrument)
+  RABEPK      P_UKB=2.507714e-05  beta=-0.003770706  cluster=L10  (Tier2-sensitivity)
+  API5        P_UKB=2.928614e-05  beta=0.01372052  cluster=L01  (Tier2-sensitivity, single-instrument)
+  CD55        P_UKB=3.56924482972106e-05  beta=-0.00283827912047289  cluster=L03  (Tier1-primary)
+  CTNNB1      P_UKB=4.43182977280055e-05  beta=-0.00552195288443661  cluster=L05  (Tier1-primary)
+  FBN1        P_UKB=0.00033055461511991  beta=0.00746610394369401  cluster=L06  (Tier1-primary, S3-curated, single-instrument)
+
+=== OCULAR PLEIOTROPY DETAIL ===
+  BICC1: 2 hits across 2 ocular trait(s)
+     - Glaucoma
+     - Glaucoma (multi-trait analysis)
+  MYBPC3: 1 hits across 1 ocular trait(s)
+     - Glaucoma (multi-trait analysis)
+  PSMC3: 9 hits across 9 ocular trait(s)
+     - Corneal resistance factor
+     - Corneal resistance factor (left)
+     - Corneal resistance factor (right)
+     - Glaucoma
+     - Glaucoma (multi-trait analysis)
+
+=== CLAIM ELIGIBILITY (pre-specified) ===
+Title eligibility (must satisfy ALL):
+  - Tier 1 origin
+  - Cluster lead (or singleton)
+  - NOT ocular pleiotropy flagged
+  - n_snps >= 2  (single-instrument -> caveat in Discussion only)
+
+Title-eligible Tier 1 anchors : 3
+  - RDH5
+  - CD55
+  - CTNNB1
+
+Independent Tier 2 anchors are reported in Discussion / Suppl Table only (per pre-specified rule).

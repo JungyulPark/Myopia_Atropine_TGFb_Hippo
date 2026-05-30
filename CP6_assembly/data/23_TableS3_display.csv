@@ -1,0 +1,48 @@
+Gene,Receptor_class,Source_DB,CTD_count,Actions,Binding,Activity,Expr,Reaction
+CHRM1,Muscarinic,"CTD,DrugBank",5,4,Yes,Yes,-,Yes
+CHRM3,Muscarinic,"CTD,DrugBank",4,3,Yes,Yes,-,Yes
+CHRM4,Muscarinic,"CTD,DrugBank",3,3,Yes,Yes,-,Yes
+CHRM2,Muscarinic,"CTD,DrugBank",2,1,Yes,Yes,-,-
+CHRM5,Muscarinic,"CTD,DrugBank",2,2,Yes,Yes,-,Yes
+CHRNA4,Nicotinic,"CTD,SwissTarget",4,4,Yes,Yes,Yes,Yes
+CHRNB2,Nicotinic,"CTD,SwissTarget",4,4,Yes,Yes,Yes,Yes
+CHRNA3,Nicotinic,SwissTarget,Not in CTD,-,-,-,-,-
+CHRNA7,Nicotinic,SwissTarget,Not in CTD,-,-,-,-,-
+CHRNB4,Nicotinic,SwissTarget,Not in CTD,-,-,-,-,-
+ADRA2A,Adrenergic,DrugBank,Not in CTD,-,-,-,-,-
+ADRA2B,Adrenergic,DrugBank,Not in CTD,-,-,-,-,-
+ADRA2C,Adrenergic,DrugBank,Not in CTD,-,-,-,-,-
+DRD1,Dopaminergic,SwissTarget,Not in CTD,-,-,-,-,-
+DRD2,Dopaminergic,SwissTarget,Not in CTD,-,-,-,-,-
+GABRA1,GABA,SwissTarget,Not in CTD,-,-,-,-,-
+GABRB2,GABA,SwissTarget,Not in CTD,-,-,-,-,-
+GABRG2,GABA,SwissTarget,Not in CTD,-,-,-,-,-
+ACHE,Other,"CTD,SwissTarget",32,32,-,Yes,Yes,Yes
+PTGS2,Other,CTD,5,4,-,-,Yes,Yes
+FOS,Other,CTD,4,4,-,-,Yes,Yes
+NOS2,Other,CTD,3,2,-,Yes,Yes,Yes
+CASP3,Other,CTD,2,2,-,-,Yes,Yes
+CCNE1,Other,CTD,2,2,-,-,Yes,-
+CDK1,Other,CTD,2,2,-,-,Yes,-
+CTNNB1,Other,CTD,2,2,-,-,Yes,Yes
+IL1B,Other,CTD,2,2,-,-,Yes,Yes
+IL6,Other,CTD,2,2,-,-,Yes,Yes
+MCM6,Other,CTD,2,2,-,-,Yes,-
+PCNA,Other,CTD,2,2,-,-,Yes,Yes
+RELA,Other,CTD,2,2,-,-,Yes,Yes
+TNF,Other,CTD,2,2,-,-,Yes,Yes
+TP53,Other,CTD,2,2,-,-,Yes,Yes
+AKT1,Other,CTD,1,1,-,Yes,-,Yes
+BAX,Other,CTD,1,1,-,-,Yes,Yes
+DVL2,Other,CTD,1,1,-,-,Yes,Yes
+EDN1,Other,CTD,1,1,-,Yes,-,-
+EGFR,Other,CTD,1,1,-,-,Yes,Yes
+EGR1,Other,CTD,1,1,-,-,Yes,Yes
+JUN,Other,CTD,1,1,-,-,-,Yes
+MAPK1,Other,CTD,1,1,-,-,-,Yes
+MAPK14,Other,CTD,1,1,-,-,-,Yes
+MAPK3,Other,CTD,1,1,-,-,-,Yes
+MAPK8,Other,CTD,1,1,-,-,-,Yes
+NOTCH4,Other,CTD,1,1,-,-,Yes,Yes
+RHOA,Other,CTD,1,1,-,-,Yes,Yes
+TGFB1,Other,CTD,1,1,-,-,Yes,Yes
